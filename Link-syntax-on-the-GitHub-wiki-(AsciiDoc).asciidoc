@@ -89,8 +89,8 @@ Then you create your relative links like:
 
 ifdef::env-github,env-browser[:outfilesuffix: .adoc]
 
-See the <<README#,README>>.
+See the `\<<README#,README>>`  --> <<README#,README>>.
 
 <<New Page>>
 
-We could also write the link as link:README{outfilesuffix}[README].
+We could also write the link as `link:README{outfilesuffix}[README]` --> link:README{outfilesuffix}[README].
