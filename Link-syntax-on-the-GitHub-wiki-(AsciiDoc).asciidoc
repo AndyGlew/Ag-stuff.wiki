@@ -13,6 +13,8 @@ Q: how do I get this on the GitHub wiki?
 
 :toc:
 
+\:toc: - unfortunately, it seems that AsciiDoc's table of contents may not work in the webpage view. That is unfortunate, I often use table contents at least for the local page and occasionally for a page hierarchy in other wikis like MediaWiki and Confluence. I can only hope that I just haven't found the correct AsciiDoc syntax.
+
 == Standard GitHub wiki help for link syntax (BOGUS!! - not applicable to AsciiDoc)
 
 Says a page on GitHub wiki help  
