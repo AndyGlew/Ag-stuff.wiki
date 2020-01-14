@@ -11,11 +11,11 @@ GitHub Wiki bitch:
 * It's one thing to have the link text not be updated, but to break the link?
 * I think I just saw this happen, but I hope that I am wrong
 
-= Bitching
+## Bitching
 
 ... I thought that speech recognition wasn't working, but it seems that something in the speech recognition system had stopped.
 
-=== [[Link syntax on the GitHub wiki (Markdown)]]
+## [[Link syntax on the GitHub wiki (Markdown)]]
 
 GitHub Wiki bitch:
 * not only does it seem that links break when their target page name changes
