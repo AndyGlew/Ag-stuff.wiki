@@ -78,3 +78,13 @@ Then you create your relative links like:
 * `\link:Creating-a-Source-Module{ext-relative}\[]` --> link:Creating-a-Source-Module{ext-relative}[]
 
 *MY CONCLUSION*: well, the GitHub wiki may support AsciiDoc, but wiki link syntax for AsciiDoc is really primitive. Doesn't seem to support coloring for pages that don't yet exist.
+
+
+== More recent GitHub wiki help from the Asciidoctor User Manual
+
+
+ifdef::env-github,env-browser[:outfilesuffix: .adoc]
+
+See the <<README#,README>>.
+
+We could also write the link as link:README{outfilesuffix}[README].
