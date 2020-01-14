@@ -24,7 +24,7 @@ Says a page on GitHub wiki help
 Is there a way to just make the link text into the name of page?
 
 * MediaWiki syntax without the | - `[[Link Text]] ` --> [[Link Text]]
-* Markdown syntax 
+* Markdown syntax - not that I can tell. The following do not seem to work:
   * `[Link Text]`
   * `[Link Text]()`
 
