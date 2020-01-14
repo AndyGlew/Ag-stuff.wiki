@@ -4,7 +4,7 @@ Welcome to the Ag-stuff wiki!
 
 Moved from https://github.com/AndyGlew/Ri5-stuff/wiki/Home---Ri5-stuff---=:--AndyGlew
 
-[[Klugey path notation A ~. B .~ C]]
+[[Klugey path notation A %= B =% C]]
 
 
 = Bitching
