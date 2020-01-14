@@ -1,3 +1,7 @@
 
 `<<AllPages()>>`:
 <<AllPages()>>
+
+
+<GlobalTOC()>>
+
