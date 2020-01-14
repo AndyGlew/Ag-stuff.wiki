@@ -19,8 +19,25 @@ Once again
 
 At least > and < are not escape characters in C strings. Although unfortunately they're not accepted or handled klugily by many wikis.
 
+E.g. the GitHub wiki does not allow slashes / in page names. It just converts them into blanks, or rather -s. You lose if you want a page name to have a slash in it, like 1/2.  The GitHub wiki even deletes that from the page title, although most wikis like Confluence are smart enough to delete the unsafe characters in the URL encoding, but to provide the funky characters in the title somehow.
 
-When /\ or <> are not accepted, I sometimes resort to kludges like :- and -:.  But even these are not accepted everywhere. For example, in the GitHub wiki these characters are deleted from page names when creating the URL.  I do not yet have a convention to indicate big endian versus little endian path notation that survives in many wikis.
+
+When /\ or <> are not accepted, I sometimes resort to kludges like := and =:. 
+
+As in A:=B:=C or C=:B=:A.   Some other sort of directionality
+
+:- / -: Do not survive the GitHub wiki
+
+Patterns using parentheses to form "blunt arrows" looked too much like Smiley's A =) B =) C or C (= B (= A.
+
+
+===
+
+
+Anyway, when you start using big versus little endian paths, the possibility of mixing the two arises
+
+Q: what does A/B\C mean?  I.e. what are the binding strengths and associativity of these path separator operators? 
+Should it be (A/B)/C => C/A/B or A/(B\C) => A/C/B. Punt!  I will consider this in error until further notice, I until I figure out a pleasant way that does not surprise me.
 
 
 
