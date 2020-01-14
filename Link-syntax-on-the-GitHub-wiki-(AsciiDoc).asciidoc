@@ -50,7 +50,7 @@ Excerpting a page
 https://github.com/asciidoctor/asciidoctor/wiki/How-to-link-to-a-relative-AsciiDoc-document
 
 
-= How to link to a relative AsciiDoc document
+== How to link to a relative AsciiDoc document
 
 Please refer to the section Navigating Between Source Files in the Asciidoctor User Manual.
 
