@@ -14,6 +14,10 @@ As I start using the GitHub wiki I'm impelled to make many complaints, marked as
 
 ## [[Link syntax on the GitHub wiki (Markdown)]]
 
+CONCLUSION:
+* I prefer to use Markdown syntax, because it knows how to color [[links to pages that do not exist yet]] red.
+* I would like to use AsciiDoc, but the AsciiDoc link/cross reference syntax is clumsy
+
 GitHub Wiki bitch:
 * not only does it seem that links break when their target page name changes
 * but there doesn't seem to be auto complete when using the pseudo-GUI link facility?
