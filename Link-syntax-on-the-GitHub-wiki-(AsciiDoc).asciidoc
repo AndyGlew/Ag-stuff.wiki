@@ -20,8 +20,10 @@ Says a page on GitHub wiki help
 
 > If your pages are rendered with Markdown, the link syntax is
 > `[Link Text](full-URL-of-wiki-page)` --> [Link Text](full-URL-of-wiki-page).
+
 * What the heck!: "full-URL-of-wiki-page" ???  Fortunately, they lie. It can be a full URL, but it can also be a peer of the current page. And possibly other relative URLs.
 * Annoyingly, the Markdown links that have not yet been created are not colored differently, so you can't tell that they have not yet been created.
+
 > With MediaWiki syntax, the link syntax is `[[Link Text|nameofwikipage]]` --> [[Link Text|nameofwikipage]].
 
 * Well, at least these MediaWiki syntax links are colored red if they don't exist yet, and blue if they do.
