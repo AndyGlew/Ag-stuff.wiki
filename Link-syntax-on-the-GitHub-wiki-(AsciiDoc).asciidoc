@@ -11,6 +11,8 @@ the link being colored differently before/after being created?
 
 Q: how do I get this on the GitHub wiki?
 
+== Standard GitHub wiki help for link syntax (BOGUS!! - not applicable to AsciiDoc)
+
 Says a page on GitHub wiki help  
 
 * https://help.github.com/en/github/building-a-strong-community/editing-wiki-content#adding-links
@@ -21,7 +23,7 @@ Says a page on GitHub wiki help
 * Unfortunately, it seems that this help page only applies to the standard GitHub wiki Markdown, and may not apply to AsciiDoc at all. So far, I haven't found a way to provide wiki style links inside and AsciiDoc formatted page in the GitHub wiki. :-(
 
 > If your pages are rendered with Markdown, the link syntax is
-> `[Link Text](full-URL-of-wiki-page)` --> [Link Text](full-URL-of-wiki-page).
+> `\[Link Text](full-URL-of-wiki-page)` --> [Link Text](full-URL-of-wiki-page).
 
 * What the heck!: "full-URL-of-wiki-page" ???  Fortunately, they lie. It can be a full URL, but it can also be a peer of the current page. And possibly other relative URLs.
 * Annoyingly, the Markdown links that have not yet been created are not colored differently, so you can't tell that they have not yet been created.
@@ -37,15 +39,15 @@ Is there a way to just make the link text into the name of page?
 
 * MediaWiki syntax without the | - `[[Link Text]] ` --> [[Link Text]]
 * Markdown syntax - not that I can tell. The following do not seem to work:
-** `[Link Text]`
-** `[Link Text]()`
+** `\[Link Text]` -> [Link Text]
+** `\[Link Text]()` -> [Link Text]()
 
 
 
 
 
 
-== Excerpting a page
+== Excerpting a help page with respect to GitHub wiki AsciiDoc
 
 https://github.com/asciidoctor/asciidoctor/wiki/How-to-link-to-a-relative-AsciiDoc-document
 
@@ -69,6 +71,6 @@ Note
 The attribute outfilesuffix is set automatically based on the backend in use.
 Then you create your relative links like:
 
-* `link:index{ext-relative}[]` --> link:index{ext-relative}[]
-* `link:Creating-a-Source-Module{ext-relative}[]` --> link:Creating-a-Source-Module{ext-relative}[]
+* `\link:index\{ext-relative}\[]` --> link:index{ext-relative}[]
+* `\link:Creating-a-Source-Module\{ext-relative}\[]` --> link:Creating-a-Source-Module{ext-relative}[]
 
