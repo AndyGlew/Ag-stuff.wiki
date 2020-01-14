@@ -1,6 +1,7 @@
+Siblings:
+* [[Link syntax on the GitHub wiki (Markdown)]] <-- senior sibling 
+* [[Link syntax on the GitHub wiki (AsciiDoc)]] 
 
-
-See also  [[Link syntax on the GitHub wiki (AsciiDoc)]]
 
 I consider that one of wiki's key features is
 creating a link to a page that has not yet been created, 
