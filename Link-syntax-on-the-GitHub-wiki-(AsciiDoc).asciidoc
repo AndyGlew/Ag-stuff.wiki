@@ -18,6 +18,8 @@ Says a page on GitHub wiki help
 > Adding links
 > You can create links in wikis using the standard markup supported by your page, or using MediaWiki syntax. For example:
 
+* Unfortunately, it seems that this help page only applies to the standard GitHub wiki Markdown, and may not apply to AsciiDoc at all. So far, I haven't found a way to provide wiki style links inside and AsciiDoc formatted page in the GitHub wiki. :-(
+
 > If your pages are rendered with Markdown, the link syntax is
 > `[Link Text](full-URL-of-wiki-page)` --> [Link Text](full-URL-of-wiki-page).
 
