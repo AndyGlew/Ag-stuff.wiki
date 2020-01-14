@@ -17,6 +17,9 @@ Says a page on GitHub wiki help
 * Annoyingly, the Markdown links that have not yet been created are not colored differently, so you can't tell that they have not yet been created.
 > With MediaWiki syntax, the link syntax is `[[Link Text|nameofwikipage]]` --> [[Link Text|nameofwikipage]].
 * Well, at least these MediaWiki syntax links are colored red if they don't exist yet, and blue if they do.
+** [[This should be a red link to a page that does not exist - please don't create it]].
+** [[This should be a blue link to a page that exists]].
+* Well, at least these MediaWiki syntax links are colored red if they don't exist yet, and blue if they do.
 
 Is there a way to just make the link text into the name of page?
 
