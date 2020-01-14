@@ -81,7 +81,6 @@ Then you create your relative links like:
 * `\link:index\{ext-relative}[]` --> link:index{ext-relative}[]
 * `\link:Creating-a-Source-Module{ext-relative}\[]` --> link:Creating-a-Source-Module{ext-relative}[]
 
-*MY CONCLUSION*: well, the GitHub wiki may support AsciiDoc, but wiki link syntax for AsciiDoc is really primitive. Doesn't seem to support coloring for pages that don't yet exist.
 
 
 == More recent GitHub wiki help from the Asciidoctor User Manual
@@ -95,3 +94,15 @@ See the `\<<README#,README>>`  --> <<README#,README>>.
 `\<<New Page#>>`  --> <<New Page#>>
 
 We could also write the link as `\link:README\{outfilesuffix}[README]` --> link:README{outfilesuffix}[README].
+
+
+
+== MY CONCLUSION
+
+well, the GitHub wiki may support AsciiDoc, but wiki link syntax for AsciiDoc is really primitive. 
+
+Doesn't seem to support coloring for pages that don't yet exist. Although that might be a question of getting the correct stylesheet support.
+
+I find the AsciiDoc's link syntax clumsy, between pages in the same wiki. It's obviously oriented more towards cross-references/links within the same document.
+
+For the moment, I'm not going to use AsciiDoc. It will slow me down. And I don't need to be slowed down.
