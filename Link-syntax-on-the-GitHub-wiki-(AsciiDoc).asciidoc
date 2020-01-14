@@ -87,13 +87,13 @@ Then you create your relative links like:
 == More recent GitHub wiki help from the Asciidoctor User Manual
 
 
-ifdef::env-github,env-browser[:outfilesuffix: .adoc]
 
 See the `\<<README#,README>>`  --> <<README#,README>>.
 
 \<<New Page>>
 
-<<New Page#>>
+\<<New Page#>>  --> <<New Page#>>
+
 
 
 We could also write the link as `link:README{outfilesuffix}[README]` --> link:README{outfilesuffix}[README].
