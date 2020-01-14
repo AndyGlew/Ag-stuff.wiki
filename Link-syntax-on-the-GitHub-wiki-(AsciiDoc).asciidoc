@@ -90,7 +90,7 @@ Then you create your relative links like:
 
 See the `\<<README#,README>>`  --> <<README#,README>>.
 
-\<<New Page>>
+\<<New Page>> --> <<New Page>>
 
 \<<New Page#>>  --> <<New Page#>>
 
