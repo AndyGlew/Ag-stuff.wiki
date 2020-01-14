@@ -11,6 +11,8 @@ the link being colored differently before/after being created?
 
 Q: how do I get this on the GitHub wiki?
 
+:toc:
+
 == Standard GitHub wiki help for link syntax (BOGUS!! - not applicable to AsciiDoc)
 
 Says a page on GitHub wiki help  
