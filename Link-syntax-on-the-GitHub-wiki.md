@@ -25,7 +25,7 @@ Is there a way to just make the link text into the name of page?
 
 * MediaWiki syntax without the | - `[[Link Text]] ` --> [[Link Text]]
 * Markdown syntax 
-** `[Link Text]`
-** `[Link Text]()`
+  * `[Link Text]`
+  * `[Link Text]()`
 
 
