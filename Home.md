@@ -1,6 +1,6 @@
 Welcome to the Ag-stuff wiki!
 
-see [[README]] [[README.md]]
+see [[README]] [[README.md]] [[../README.md]]
 
 
 Moved from https://github.com/AndyGlew/Ri5-stuff/wiki/Home---Ri5-stuff---=:--AndyGlew
