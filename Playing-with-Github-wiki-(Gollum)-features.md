@@ -1,4 +1,4 @@
-<!-- --- title: My page title -->
+<!-- title: My page title -->
 
 `<<AllPages()>>`:
 <<AllPages()>>
