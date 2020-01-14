@@ -3,5 +3,5 @@
 <<AllPages()>>
 
 
-<GlobalTOC()>>
+<<GlobalTOC()>>
 
