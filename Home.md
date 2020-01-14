@@ -3,6 +3,7 @@ Welcome to the Ag-stuff wiki!
 Moved from https://github.com/AndyGlew/Ri5-stuff/wiki/Home---Ri5-stuff---=:--AndyGlew
 
 
+== [[Playing with Github wiki (Gollum) features]]
 
 ## Bitching
 
