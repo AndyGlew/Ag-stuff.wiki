@@ -1,3 +1,7 @@
+
+
+See also  [[Link syntax on the GitHub wiki (AsciiDoc)]]
+
 I consider that one of wiki's key features is
 creating a link to a page that has not yet been created, 
 the page being created when I click on it,
