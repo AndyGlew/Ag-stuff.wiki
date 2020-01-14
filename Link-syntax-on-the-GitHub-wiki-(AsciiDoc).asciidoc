@@ -42,11 +42,11 @@ Is there a way to just make the link text into the name of page?
 
 
 
-======
 
 
 
-Excerpting a page
+== Excerpting a page
+
 https://github.com/asciidoctor/asciidoctor/wiki/How-to-link-to-a-relative-AsciiDoc-document
 
 
