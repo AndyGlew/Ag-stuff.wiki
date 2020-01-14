@@ -56,7 +56,10 @@ https://github.com/asciidoctor/asciidoctor/wiki/How-to-link-to-a-relative-AsciiD
 
 Please refer to the section Navigating Between Source Files in the Asciidoctor User Manual.
 
-The information that follows describes a deprecated approach that is no longer recommended.
+
+*DEPRECATED*: The information that follows describes a deprecated approach that is no longer recommended.
+
+* so where is the recommended approach?!?
 
 A syntax for creating links to relative documents that work both in GitHub previews and in the published documentation (HTML, PDF, etc) is currently being discussed in Asciidoctor issue #417. Until that issue is resolved, this page outlines strategies that can be used with the existing syntax.
 
@@ -71,6 +74,7 @@ Note
 The attribute outfilesuffix is set automatically based on the backend in use.
 Then you create your relative links like:
 
-* `\link:index\{ext-relative}\[]` --> link:index{ext-relative}[]
-* `\link:Creating-a-Source-Module\{ext-relative}\[]` --> link:Creating-a-Source-Module{ext-relative}[]
+* `\link:index\{ext-relative}[]` --> link:index{ext-relative}[]
+* `\link:Creating-a-Source-Module{ext-relative}\[]` --> link:Creating-a-Source-Module{ext-relative}[]
 
+*MY CONCLUSION*: well, the GitHub wiki may support AsciiDoc, but wiki link syntax for AsciiDoc is really primitive. Doesn't seem to support coloring for pages that don't yet exist.
