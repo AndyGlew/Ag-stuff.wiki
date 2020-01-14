@@ -91,4 +91,6 @@ ifdef::env-github,env-browser[:outfilesuffix: .adoc]
 
 See the <<README#,README>>.
 
+<<New Page>>
+
 We could also write the link as link:README{outfilesuffix}[README].
