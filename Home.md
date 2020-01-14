@@ -13,19 +13,25 @@ Moved from https://github.com/AndyGlew/Ri5-stuff/wiki/Home---Ri5-stuff---=:--And
 
 == Fast wiki linking
 
+I consider that one of wiki's key features is
+creating a link to a page that has not yet been created, 
+the page being created when I click on it,
+the link being colored differently before/after being created?
 
-Adding links
-You can create links in wikis using the standard markup supported by your page, or using MediaWiki syntax. For example:
+Q: how do I get this on the GitHub wiki?
 
-If your pages are rendered with Markdown, the link syntax is
-`[Link Text](full-URL-of-wiki-page)` --> [Link Text](full-URL-of-wiki-page).
+Says a page on GitHub wiki help  
+* https://help.github.com/en/github/building-a-strong-community/editing-wiki-content#adding-links
+
+> Adding links
+> You can create links in wikis using the standard markup supported by your page, or using MediaWiki syntax. For example:
+
+> If your pages are rendered with Markdown, the link syntax is
+> `[Link Text](full-URL-of-wiki-page)` --> [Link Text](full-URL-of-wiki-page).
 * What the heck!: "full-URL-of-wiki-page" ???
 * Annoyingly, the Markdown links that have not yet been created are not colored differently, so you can't tell that they have not yet been created.
-
-
-With MediaWiki syntax, the link syntax is [[Link Text|nameofwikipage]].
-`[[Link Text|nameofwikipage]]` --> [[Link Text|nameofwikipage]].
-Well, at least these MediaWiki syntax links are colored red if they don't exist yet, and blue if they do.
+> With MediaWiki syntax, the link syntax is `[[Link Text|nameofwikipage]]` --> [[Link Text|nameofwikipage]].
+* Well, at least these MediaWiki syntax links are colored red if they don't exist yet, and blue if they do.
 
 Is there a way to just make the link text into the name of page?
 
@@ -34,11 +40,4 @@ Is there a way to just make the link text into the name of page?
 ** `[Link Text]`
 ** `[Link Text]()`
 
-OK, how do I create a wiki style link 
-to a page that has not yet been created, 
-which will be created when I click on it,
-colored differently before/after being created?
-
-[link to new page not yet created]
-[some page](Some Page)
 
