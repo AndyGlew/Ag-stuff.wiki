@@ -1,7 +1,8 @@
-Welcome to the Ag-stuff wiki!
+Ag-stuff wiki
 
 Moved from https://github.com/AndyGlew/Ri5-stuff/wiki/Home---Ri5-stuff---=:--AndyGlew
 
+See [[AndyGlew locations on GitHub]] press save page
 
 ## [[Playing with Github wiki (Gollum) features]]
 
