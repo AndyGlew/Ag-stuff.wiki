@@ -31,11 +31,27 @@ Line #2.
 Yes, I can strikethrough multiple lines, but I must obey the "no spaces between the markup characters like tilde ~~ and the text to which is applied" (which I find quite annoying).
 END DELETION.~~
 
-
 # TOC - Table Of Contents [FAIL]
 
 `[[_TOC_]]`
 [[_TOC_]]
+
+Darn, I really want tables of contents on my wiki pages. Undoubtedly I will have to generate them off-line, and merge them into the GitHub wiki get repo. Which will mean that they will nearly always be out of date.
+
+# Transclusion
+
+I really hope the transclusion works, although I would not be surprised if it doesn't.
+
+Here is a link to the include target, [[include target or includee]].
+
+Now here I am attempting to actually include the include target 
+`[[include:include target or includee]]` -->
+[[include:include target or includee]]
+
+
+
+
+
 
 # Macros [FAIL]
 It doesn't look like Gollum macros are enabled by default on the Gollum base GitHub wiki.
@@ -50,4 +66,5 @@ Undoubtedly disabled for security. Doesn't mean I would like to be able to use t
 
 ## GlobalTOC
 <<GlobalTOC()>>
+
 
