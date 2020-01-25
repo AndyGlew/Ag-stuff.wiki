@@ -29,7 +29,7 @@ Can I strikethrough multiple lines?
 Line #1.
 Line #2.
 Yes, I can strikethrough multiple lines, but I must obey the "no spaces between the markup characters like tilde and the text to which is applied" (which I find quite annoying).
-END DELETION. ~~
+END DELETION.~~
 
 
 # TOC - Table Of Contents [FAIL]
