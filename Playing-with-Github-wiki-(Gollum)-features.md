@@ -100,6 +100,8 @@ code block
 
 ## Syntax highlighted code blocks
 
+` ```ruby `
+
 ```ruby
 def foo
     puts 'bar'
