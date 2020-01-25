@@ -10,25 +10,19 @@ https://github.github.com/gfm seem to be more specifically the Markdown used in 
 Basic heading to work, using # ## ## as usual
 
 # Styling text:
-
-~~hello~~ there
-~~ hello ~~
-
-* single asterisk as word * bold *
-does the style stuff **seemed ** to work
  
-oh, this is effing annoying!!!: It seems that to bold text like an individual word there can be no spaces between the rapping characters and the word  
+This is effing annoying!!!: It seems that to bold text like an individual word there can be no spaces between the rapping characters and the word. 
 * FAIL: `** bold **` --> ** bold **
 * OKAY: `**bold**` --> **bold**
-
+Things like this are wired to begin to hate Markdown and other wiki markup languages. Bloody inconsistencies.
 
 * `**bold**` --> **bold**
-  * `__bold__` --> __bold __
-* `* italic *` --> * italic *
-  * `*_ italic _` --> * italic * 
-* `~ strikethrough ~` --> ~ strikethrough ~
-* `** bold _ nested italic _ more bold **` --> ** bold _ nested italic _ more bold **
-* `*** bold italic***` --> *** bold italic***
+  * `__bold__` --> __bold__
+* `*italic*` --> *italic*
+  * `*_italic_` --> *italic* 
+* `~strikethrough~` --> ~strikethrough~
+* `**bold _nested italic_ more bold**` --> **bold _nested italic_ more bold**
+* `***bold italic***` --> ***bold italic***
 
 ~~
 Can I strikethrough multiple lines?
