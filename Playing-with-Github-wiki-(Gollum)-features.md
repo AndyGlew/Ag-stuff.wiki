@@ -9,6 +9,11 @@ https://github.github.com/gfm seem to be more specifically the Markdown used in 
 
 Basic heading to work, using # ## ## as usual
 
+## FAIL: no section editing
+
+I really do wish I had the ability to edit just a section, not the entire page. One gets addicted to that functionality. Especially when transclusion is not working as seems to be the case on the GitHub wiki.
+
+
 # Styling text:
  
 This is effing annoying!!!: It seems that to bold text like an individual word there can be no spaces between the rapping characters and the word. 
@@ -38,18 +43,12 @@ END DELETION.~~
 
 Darn, I really want tables of contents on my wiki pages. Undoubtedly I will have to generate them off-line, and merge them into the GitHub wiki get repo. Which will mean that they will nearly always be out of date.
 
-# Transclusion
+# Transclusion [FAIL]
 
 I really hope the transclusion works, although I would not be surprised if it doesn't.
 
-Here is a link to the include target, [[include target or includee]].
-
-Now here I am attempting to actually include the include target 
-`[[include:include target or includee]]` -->
-[[include:include target or includee]]
-
-[[include-test]]
-[[include:include-test]]
+Here is a link to the include target, [[IncludeTest]]
+`[[include:IncludeTest]]` --> [[include:IncludeTest]]
 
 
 
