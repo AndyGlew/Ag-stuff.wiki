@@ -1,6 +1,8 @@
 Beware: pages like https://help.github.com/en/github/writing-on-github
 seem to be describing AsciiDoc markup, not the Markdown used in GitHub wiki pages.
 
+https://github.github.com/gfm seem to be more specifically the Markdown used in the GitHub wiki.
+
 
 
 # Headings
@@ -15,7 +17,7 @@ does the style stuff **seemed ** to work
   * `__ bold __` --> __ bold __
 * `* italic *` --> * italic *
   * `*_ italic _` --> * italic * 
-* `~~ strikethrough ~~` --> ~~ strikethrough ~~
+* `~ strikethrough ~` --> ~ strikethrough ~
 * `** bold _ nested italic _ more bold **` --> ** bold _ nested italic _ more bold **
 * `*** bold italic***` --> *** bold italic***
 
