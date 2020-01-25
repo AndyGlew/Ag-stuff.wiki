@@ -65,13 +65,17 @@ It doesn't look like Gollum macros are enabled by default on the Gollum base Git
 Undoubtedly disabled for security. Doesn't mean I would like to be able to use them.
 
 
-## AllPages
+## AllPages [FAIL]
 `<<AllPages()>>`:
 <<AllPages()>>
 
 
-## GlobalTOC
+## GlobalTOC [FAIL]
 <<GlobalTOC()>>
+
+## Navigation [FAIL]
+<<Navigation()>>
+
 
 
 # Escaping tags
@@ -107,3 +111,9 @@ def foo
     puts 'bar'
 end
 ```
+
+Q: is there a syntax highlighting package suitable for my work, e.g. RISC-V assembly (possibly), but more general ad hoc notations (probably not)?
+
+# Colors [FAIL]
+
+I really like using colored text and background/highlighting for emphasis in my wiki pages. So far I have not been able to find them in the GitHub wiki/Gollum/Markdown.   Last time I used AsciiDoc I had to use an external script if I remember correctly.
