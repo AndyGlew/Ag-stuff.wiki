@@ -36,12 +36,8 @@ Line #2.
 Yes, I can strikethrough multiple lines, but I must obey the "no spaces between the markup characters like tilde ~~ and the text to which is applied" (which I find quite annoying).
 END DELETION.~~
 
-# TOC - Table Of Contents [FAIL]
 
-`[[_TOC_]]`
-[[_TOC_]]
 
-Darn, I really want tables of contents on my wiki pages. Undoubtedly I will have to generate them off-line, and merge them into the GitHub wiki get repo. Which will mean that they will nearly always be out of date.
 
 # Transclusion [FAIL]
 
@@ -50,8 +46,17 @@ I really hope the transclusion works, although I would not be surprised if it do
 Here is a link to the include target, [[IncludeTest]]
 `[[include:IncludeTest]]` --> [[include:IncludeTest]]
 
+I am disappointed but not surprised to find that transclusion, even just single inclusion, is disabled on the GitHub wiki.
+
+?? This may be something else I want to add by an external script ??
 
 
+# TOC - Table Of Contents [FAIL]
+
+`[[_TOC_]]`
+[[_TOC_]]
+
+Darn, I really want tables of contents on my wiki pages. Undoubtedly I will have to generate them off-line, and merge them into the GitHub wiki get repo. Which will mean that they will nearly always be out of date.
 
 
 # Macros [FAIL]
@@ -69,3 +74,7 @@ Undoubtedly disabled for security. Doesn't mean I would like to be able to use t
 <<GlobalTOC()>>
 
 
+# Escaping tags
+
+I have already been escaping arbitrary syntax by backtick: `[[link-disabled]]`.
+You can also disable it by a single quote: '[[link-disabled]] or `'[[link-disabled]]`
