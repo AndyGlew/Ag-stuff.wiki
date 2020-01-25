@@ -17,8 +17,13 @@ Basic heading to work, using # ## ## as usual
 * single asterisk as word * bold *
 does the style stuff **seemed ** to work
  
-* `** bold **` --> ** bold **
-  * `__ bold __` --> __ bold __
+oh, this is effing annoying!!!: It seems that to bold text like an individual word there can be no spaces between the rapping characters and the word  
+* FAIL: `** bold **` --> ** bold **
+* OKAY: `**bold**` --> **bold**
+
+
+* `**bold**` --> **bold**
+  * `__bold__` --> __bold __
 * `* italic *` --> * italic *
   * `*_ italic _` --> * italic * 
 * `~ strikethrough ~` --> ~ strikethrough ~
