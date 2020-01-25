@@ -48,6 +48,8 @@ Now here I am attempting to actually include the include target
 `[[include:include target or includee]]` -->
 [[include:include target or includee]]
 
+[[include-test]]
+[[include:include-test]]
 
 
 
