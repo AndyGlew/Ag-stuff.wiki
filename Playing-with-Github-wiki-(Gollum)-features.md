@@ -3,11 +3,11 @@ https://help.github.com/en/github/writing-on-github
 
 # Headings
 
-Basic heading seem to work, using # ## ## as usual
+Basic heading to work, using # ## ## as usual
 
 # Styling text:
 * single asterisk as word * bold *
-
+does the style stuff **seemed ** to work
  
 * `** bold **` --> ** bold **
   * `__ bold __` --> __ bold __
