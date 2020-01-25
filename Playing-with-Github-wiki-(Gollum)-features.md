@@ -1,4 +1,6 @@
-https://help.github.com/en/github/writing-on-github
+Beware: pages like https://help.github.com/en/github/writing-on-github
+seem to be describing AsciiDoc markup, not the Markdown used in GitHub wiki pages.
+
 
 
 # Headings
