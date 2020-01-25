@@ -12,6 +12,7 @@ Basic heading to work, using # ## ## as usual
 # Styling text:
 
 ~~hello~~ there
+~~ hello ~~
 
 * single asterisk as word * bold *
 does the style stuff **seemed ** to work
