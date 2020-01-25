@@ -89,3 +89,19 @@ this
   a
 code block
 ```
+## 3+ tildes
+
+~~~~
+this 
+   is
+  a
+code block
+~~~~
+
+## Syntax highlighted code blocks
+
+```ruby
+def foo
+    puts 'bar'
+end
+```
