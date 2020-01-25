@@ -24,10 +24,12 @@ Things like this are wired to begin to hate Markdown and other wiki markup langu
 * `**bold _nested italic_ more bold**` --> **bold _nested italic_ more bold**
 * `***bold italic***` --> ***bold italic***
 
-~~FAIL:
+~~BEGIN DELETION:
 Can I strikethrough multiple lines?
 Line #1.
-line #2.~~
+Line #2.
+Yes, I can strikethrough multiple lines, but I must obey the "no spaces between the markup characters like ~~ and the text rule" (which I find quite annoying).
+END DELETION. ~~
 
 
 # TOC - Table Of Contents [FAIL]
