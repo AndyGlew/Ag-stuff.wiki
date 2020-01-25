@@ -10,6 +10,9 @@ https://github.github.com/gfm seem to be more specifically the Markdown used in 
 Basic heading to work, using # ## ## as usual
 
 # Styling text:
+
+~~hello~~ there
+
 * single asterisk as word * bold *
 does the style stuff **seemed ** to work
  
