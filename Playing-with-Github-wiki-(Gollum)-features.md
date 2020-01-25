@@ -6,7 +6,10 @@ boldbold  italicbold plus italic
 
 Basic heading seem to work, using # ## ## as usual
 
-Styling text: 
+# Styling text:
+* bold *
+
+ 
 * `** bold **` --> ** bold **
   * `__ bold __` --> __ bold __
 * `* italic *` --> * italic *
