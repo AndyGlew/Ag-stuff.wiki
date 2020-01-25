@@ -1,12 +1,25 @@
 https://help.github.com/en/github/writing-on-github
 
+boldbold  italicbold plus italic
 
 # Headings
 
 Basic heading seem to work, using # ## ## as usual
 
 Styling text: 
-`***bold***` --> ***bold***
+* `** bold **` --> ** bold **
+  * `__ bold __` --> __ bold __
+* `* italic *` --> * italic *
+  * `*_ italic _` --> * italic * 
+* `~~ strikethrough ~~` --> ~~ strikethrough ~~
+* `** bold _ nested italic _ more bold **` --> ** bold _ nested italic _ more bold **
+* `*** bold italic***` --> *** bold italic***
+
+~~
+Can I strikethrough multiple lines?
+Line #1
+line #2
+~~
 
 
 # TOC - Table Of Contents [FAIL]
