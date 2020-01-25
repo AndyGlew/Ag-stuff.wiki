@@ -1,13 +1,12 @@
 https://help.github.com/en/github/writing-on-github
 
-boldbold  italicbold plus italic
 
 # Headings
 
 Basic heading seem to work, using # ## ## as usual
 
 # Styling text:
-* bold *
+* single asterisk as word * bold *
 
  
 * `** bold **` --> ** bold **
