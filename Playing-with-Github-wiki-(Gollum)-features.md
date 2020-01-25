@@ -77,4 +77,15 @@ Undoubtedly disabled for security. Doesn't mean I would like to be able to use t
 # Escaping tags
 
 I have already been escaping arbitrary syntax by backtick: `[[link-disabled]]`.
-You can also disable it by a single quote: '[[link-disabled]] or `'[[link-disabled]]`
+You can also disable it by a single quote: '[[link-disabled]] or `'[[link-disabled]]`. The difference seems to be what formatting is applied.
+
+# CODE BLOCKS
+
+## triple backtick
+
+```
+this 
+   is
+  a
+code block
+```
