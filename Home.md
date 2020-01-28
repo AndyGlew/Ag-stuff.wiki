@@ -6,6 +6,8 @@ See [[AndyGlew locations on GitHub]]
 
 ## [[Playing with Github wiki (Gollum) features]]
 
+* [[WORKAROUND: linking between GitHub issue tracker and wiki]]
+
 ## Bitching
 
 ... I thought that speech recognition wasn't working, but it seems that something in the speech recognition system had stopped.
