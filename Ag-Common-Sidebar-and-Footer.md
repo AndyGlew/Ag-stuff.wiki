@@ -11,7 +11,8 @@ I therefore replicate by copying. I provide a link to this [[Ag Common Sidebar a
 
 # Common Content
 
-Here is the common sidebar content (remove the > block quotes that set it apart):
+Here is an examplecommon sidebar content,
+although for practical reasons the actual [_Sidebar](_Sidebar/_edit) content is authoritative:
 
 >| <em>[This repo](..)</em> |
 >|---|
