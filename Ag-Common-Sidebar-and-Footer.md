@@ -8,7 +8,7 @@ I therefore replicate by copying. I provide a link to this [[Ag Common Sidebar a
 
 Here is the common sidebar content:
 
-<li>
+<ul>
 | <em>[This repo](..)</em> |
 |---|
 | [wiki](Home)           |
@@ -19,16 +19,16 @@ Here is the common sidebar content:
 | [Ri5](https://github.com/AndyGlew/Ri5-stuff/wiki) [...](https://github.com/AndyGlew/Ag-stuff/wiki/Ri5-links)|
 | [ca.n](https://github.com/AndyGlew/comp-arch.net/wiki) [...](https://github.com/AndyGlew/Ag-stuff/wiki/Comp-Arch-links)|
 | <em><b>[Common Sidebar](https://github.com/AndyGlew/Ag-stuff/wiki/Ag-Common-Sidebar-and-Footer)</b></em> |
-</li>
+</ul>
 
 Here is the common footer content
-<li>
+<ul>
 Ag-stuff wiki common footer: Jump to:
 | This wiki (+repo?)     | [wiki](Home)           | [TOC](TOC---Table-of-Contents) | [repo](..) | 
 | -------------|-------------| -----|---|
 | Ag-stuff absolute      | [wiki](https://github.com/AndyGlew/Ag-stuff/wiki) | [TOC](https://github.com/AndyGlew/Ag-stuff/wiki/TOC---Table-of-Contents) | [repo](https://github.com/AndyGlew/Ag-stuff/wiki) |
 | Ri5-stuff absolute      | [wiki](https://github.com/AndyGlew/Ri5-stuff/wiki) | [TOC](https://github.com/AndyGlew/Ri5-stuff/wiki/TOC---Table-of-Contents) | [repo](https://github.com/AndyGlew/Ri5-stuff/wiki) |
-</li>
+</ul>
 
 
 
