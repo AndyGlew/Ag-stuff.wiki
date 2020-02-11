@@ -47,3 +47,29 @@ Edit links for sidebar and footer
 | Ri5-stuff | [_Sidebar](https://github.com/AndyGlew/Ri5-stuff/wiki/_Sidebar/_edit) | [_Footer](https://github.com/AndyGlew/Ri5-stuff/wiki/_Footer/_edit) |
 | comp-arch.net | [_Sidebar](https://github.com/AndyGlew/comp-arch.net/wiki/_Sidebar/_edit) | [_Footer](https://github.com/AndyGlew/comp-arch.net/wiki/_Footer/_edit) |
 
+## Problems
+
+Annoying:
+	• the \[[ name | link ]] syntax does not work in tables, because of the |
+	• so must use the \[name](link) syntax
+		○ unfortunately, the \[name](link) syntax does not color non-existent links
+		○ TBD: try to color \[name](link) syntax links when they do not exist
+
+For example:
+~~~
+using \[[..]]: [[this is a link to a page that should not exist]]
+
+using \[[..|..]: [[this is a link to a page that should not exist|bad link]]
+
+using \[](): [this is a link to a page that should not exist](bad link)
+~~~
+~~~
+using \[[..]]: [[this is a link to a page that should not exist]]
+
+using \[[..|..]: [[this is a link to a page that should not exist|bad link]]
+
+using \[](): [this is a link to a page that should not exist](bad link)
+
+
+
+
