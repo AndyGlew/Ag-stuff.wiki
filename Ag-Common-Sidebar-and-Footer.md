@@ -50,25 +50,21 @@ Edit links for sidebar and footer
 ## Problems
 
 Annoying:
-	• the \[[ name | link ]] syntax does not work in tables, because of the |
-	• so must use the \[name](link) syntax
-		○ unfortunately, the \[name](link) syntax does not color non-existent links
-		○ TBD: try to color \[name](link) syntax links when they do not exist
+* the \[[ name | link ]] syntax does not work in tables, because of the |
+* so must use the \[name](link) syntax
+  * unfortunately, the \[name](link) syntax does not color non-existent links
+    * TBD: try to color \[name](link) syntax links when they do not exist
 
 For example:
 ~~~
-using \[[..]]: [[this is a link to a page that should not exist]]
-
-using \[[..|..]: [[this is a link to a page that should not exist|bad link]]
-
-using \[](): [this is a link to a page that should not exist](bad link)
+* using \[[..]]: [[this is a link to a page that should not exist]]
+* using \[[..|..]: [[this is a link to a page that should not exist|bad link]]
+* using \[](): [this is a link to a page that should not exist](bad link)
 ~~~
-~~~
-using \[[..]]: [[this is a link to a page that should not exist]]
 
-using \[[..|..]: [[this is a link to a page that should not exist|bad link]]
-
-using \[](): [this is a link to a page that should not exist](bad link)
+* using \[[..]]: [[this is a link to a page that should not exist]]
+* using \[[..|..]: [[this is a link to a page that should not exist|bad link]]
+* using \[](): [this is a link to a page that should not exist](bad link)
 
 
 
