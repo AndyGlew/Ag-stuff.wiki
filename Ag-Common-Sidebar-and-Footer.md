@@ -39,5 +39,5 @@ Edit links for sidebar and footer
 |-------|---------|--------|
 | Ag-stuff | [_Sidebar](https://github.com/AndyGlew/Ag-stuff/wiki/_Sidebar/_edit) | [_Footer](https://github.com/AndyGlew/Ag-stuff/wiki/_Footer/_edit) |
 | Ri5-stuff | [_Sidebar](https://github.com/AndyGlew/Ri5-stuff/wiki/_Sidebar/_edit) | [_Footer](https://github.com/AndyGlew/Ri5-stuff/wiki/_Footer/_edit) |
-| comp-arch.net | [_Sidebar](https://github.com/AndyGlew/comp-arch.net/wiki/_Sidebar) | [_Footer](https://github.com/AndyGlew/comp-arch.net/wiki/_Footer/_edit) |
+| comp-arch.net | [_Sidebar](https://github.com/AndyGlew/comp-arch.net/wiki/_Sidebar/_edit) | [_Footer](https://github.com/AndyGlew/comp-arch.net/wiki/_Footer/_edit) |
 
