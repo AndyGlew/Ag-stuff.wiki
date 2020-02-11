@@ -10,6 +10,14 @@ I therefore replicate by copying. I provide a link to this [[Ag Common Sidebar a
 
 (TBD: eventually, scripts to automatically do this copying, although not in real time if I cannot tweak the GH wiki. This should be an example of the [[link/cache/update protocol]].)
 
+## Where used
+Edit links for sidebar and footer
+| Where | Sidebar | Footer |
+|-------|---------|--------|
+| Ag-stuff | [_Sidebar](https://github.com/AndyGlew/Ag-stuff/wiki/_Sidebar/_edit) | [_Footer](https://github.com/AndyGlew/Ag-stuff/wiki/_Footer/_edit) |
+| Ri5-stuff | [_Sidebar](https://github.com/AndyGlew/Ri5-stuff/wiki/_Sidebar/_edit) | [_Footer](https://github.com/AndyGlew/Ri5-stuff/wiki/_Footer/_edit) |
+| comp-arch.net | [_Sidebar](https://github.com/AndyGlew/comp-arch.net/wiki/_Sidebar/_edit) | [_Footer](https://github.com/AndyGlew/comp-arch.net/wiki/_Footer/_edit) |
+
 
 ### _Sidebar
 
@@ -39,13 +47,6 @@ Here is the common footer content (remove the > block quotes that set it apart):
 >| Ri5-stuff absolute      | [wiki](https://github.com/AndyGlew/Ri5-stuff/wiki) | [TOC](https://github.com/AndyGlew/Ri5-stuff/wiki/TOC---Table-of-Contents) | [repo](https://github.com/AndyGlew/Ri5-stuff/wiki) |
 </ul>
 
-## Where used
-Edit links for sidebar and footer
-| Where | Sidebar | Footer |
-|-------|---------|--------|
-| Ag-stuff | [_Sidebar](https://github.com/AndyGlew/Ag-stuff/wiki/_Sidebar/_edit) | [_Footer](https://github.com/AndyGlew/Ag-stuff/wiki/_Footer/_edit) |
-| Ri5-stuff | [_Sidebar](https://github.com/AndyGlew/Ri5-stuff/wiki/_Sidebar/_edit) | [_Footer](https://github.com/AndyGlew/Ri5-stuff/wiki/_Footer/_edit) |
-| comp-arch.net | [_Sidebar](https://github.com/AndyGlew/comp-arch.net/wiki/_Sidebar/_edit) | [_Footer](https://github.com/AndyGlew/comp-arch.net/wiki/_Footer/_edit) |
 
 ## Problems
 
@@ -66,6 +67,7 @@ For example:
 * using \[[..|..]: [[this is a link to a page that should not exist|bad link]]
 * using \[](): [this is a link to a page that should not exist](bad link)
 
-
+Wait, it may be not quite what I thought: the _Sidebar and _Footer may be in a different syntax, e.g. AsciiDoc rather than Markdown.
+Same problem: I would like links to pages that do not exist to be distinguished.
 
 
