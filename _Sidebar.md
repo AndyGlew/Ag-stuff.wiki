@@ -4,6 +4,6 @@
 | [TOC](TOC---Table-of-Contents) |
 | [repo](..) | 
 | __GH abs__ |
-| [Ag](https://github.com/AndyGlew/Ag-stuff/wiki) [->](https://github.com/AndyGlew/Ag-stuff/wiki/Ag links)| 
-| [Ri5](https://github.com/AndyGlew/Ri5-stuff/wiki) [->](https://github.com/AndyGlew/Ag-stuff/wiki/Ri5 links)|
-| [ca.n](https://github.com/AndyGlew/comp-arch.net/wiki) [->](https://github.com/AndyGlew/Ag-stuff/wiki/Comp-Arch links)|
+| [Ag](https://github.com/AndyGlew/Ag-stuff/wiki) [->](https://github.com/AndyGlew/Ag-stuff/wiki/Ag-links)| 
+| [Ri5](https://github.com/AndyGlew/Ri5-stuff/wiki) [->](https://github.com/AndyGlew/Ag-stuff/wiki/Ri5-links)|
+| [ca.n](https://github.com/AndyGlew/comp-arch.net/wiki) [->](https://github.com/AndyGlew/Ag-stuff/wiki/Comp-Arch-links)|
