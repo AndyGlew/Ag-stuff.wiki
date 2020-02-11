@@ -1,7 +1,8 @@
 
-# Common Stuff
+## Common Wiki Stuff: _Sidebar and _Footer
 
 I (try to) use similar, possibly identical, sidebars and footers in several of my GitHub wikis.
+(And I will probably try to share other support stuff, as I find out what other support stuff the GitHub wiki uses.)
 
 Unfortunately, the GitHub wikis do not have transclusion AFAICT, neither locally nor across wikis. So I cannot arrange for all of these GitHub wikis' sidebars to point to the same source.
 
@@ -9,10 +10,11 @@ I therefore replicate by copying. I provide a link to this [[Ag Common Sidebar a
 
 (TBD: eventually, scripts to automatically do this copying, although not in real time if I cannot tweak the GH wiki. This should be an example of the [[link/cache/update protocol]].)
 
-# Common Content
 
-Here is an examplecommon sidebar content,
-although for practical reasons the actual [_Sidebar](_Sidebar/_edit) content is authoritative:
+### _Sidebar
+
+* Here is an example of the common sidebar content,
+  * although for practical reasons the actual [_Sidebar](_Sidebar/_edit) content is authoritative:
 
 >| <em>[This repo](..)</em> |
 >|---|
@@ -25,8 +27,11 @@ although for practical reasons the actual [_Sidebar](_Sidebar/_edit) content is 
 >| [ca.n](https://github.com/AndyGlew/comp-arch.net/wiki) [...](https://github.com/AndyGlew/Ag-stuff/wiki/Comp-Arch-links)|
 >| <em><b>[Common Sidebar](https://github.com/AndyGlew/Ag-stuff/wiki/Ag-Common-Sidebar-and-Footer)</b></em> |
 
-Here is the common footer content (remove the > block quotes that set it apart):
+### _Footer
 
+Here is the common footer content (remove the > block quotes that set it apart):
+* Here is an example of the common footer content,
+  * although for practical reasons the actual [_Footer](_Footer/_edit) content is authoritative:
 >Ag-stuff wiki common footer: Jump to:
 >| This wiki (+repo?)     | [wiki](Home)           | [TOC](TOC---Table-of-Contents) | [repo](..) | 
 >| -------------|-------------| -----|---|
@@ -34,7 +39,7 @@ Here is the common footer content (remove the > block quotes that set it apart):
 >| Ri5-stuff absolute      | [wiki](https://github.com/AndyGlew/Ri5-stuff/wiki) | [TOC](https://github.com/AndyGlew/Ri5-stuff/wiki/TOC---Table-of-Contents) | [repo](https://github.com/AndyGlew/Ri5-stuff/wiki) |
 </ul>
 
-# Where used
+## Where used
 Edit links for sidebar and footer
 | Where | Sidebar | Footer |
 |-------|---------|--------|
