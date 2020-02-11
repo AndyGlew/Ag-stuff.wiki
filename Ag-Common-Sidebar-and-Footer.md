@@ -36,6 +36,8 @@ Here is the common footer content (remove the > block quotes that set it apart):
 # Where used
 
 | Ag-stuff | [_Sidebar](https://github.com/AndyGlew/Ag-stuff/wiki/_Sidebar) | [_Footer](https://github.com/AndyGlew/Ag-stuff/wiki/_Footer) |
+| Ri5-stuff | [_Sidebar](https://github.com/AndyGlew/Ri5-stuff/wiki/_Sidebar) | [_Footer](https://github.com/AndyGlew/Ri5-stuff/wiki/_Footer) |
+| comp-arch.net | [_Sidebar](https://github.com/AndyGlew/comp-arch.net/wiki/_Sidebar) | [_Footer](https://github.com/AndyGlew/comp-arch.net/wiki/_Footer) |
 
 
 
