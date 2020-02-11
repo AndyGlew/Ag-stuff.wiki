@@ -35,11 +35,9 @@ Here is the common footer content (remove the > block quotes that set it apart):
 
 # Where used
 Edit links for sidebar and footer
+| Where | Sidebar | Footer |
+|-------|---------|--------|
 | Ag-stuff | [_Sidebar](https://github.com/AndyGlew/Ag-stuff/wiki/_Sidebar/_edit) | [_Footer](https://github.com/AndyGlew/Ag-stuff/wiki/_Footer/_edit) |
 | Ri5-stuff | [_Sidebar](https://github.com/AndyGlew/Ri5-stuff/wiki/_Sidebar/_edit) | [_Footer](https://github.com/AndyGlew/Ri5-stuff/wiki/_Footer/_edit) |
 | comp-arch.net | [_Sidebar](https://github.com/AndyGlew/comp-arch.net/wiki/_Sidebar) | [_Footer](https://github.com/AndyGlew/comp-arch.net/wiki/_Footer/_edit) |
-
-
-
-
 
