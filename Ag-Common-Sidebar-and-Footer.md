@@ -1,0 +1,35 @@
+I (try to) use similar, possibly identical, sidebars and footers in several of my GitHub wikis.
+
+Unfortunately, the GitHub wikis do not have transclusion AFAICT, neither locally nor across wikis. So I cannot arrange for all of these GitHub wikis' sidebars to point to the same source.
+
+I therefore replicate by copying. I provide a link to this [[Ag Common Sidebar and Footer]] page in my [Ag-stuff](https://github.com/AndyGlew/Ag-stuff/wiki), at tghe top of each sidebar and footer.
+
+(TBD: eventually, scripts to automatically do this copying, although not in real time if I cannot tweak the GH wiki. This should be an example of the [[link/cache/update protocol]].)
+
+Here is the common sidebar content:
+
+<li>
+| <em>[This repo](..)</em> |
+|---|
+| [wiki](Home)           |
+| [TOC](TOC---Table-of-Contents) |
+| [repo](..) | 
+| <em><b>GH abs</b></em> |
+| [Ag](https://github.com/AndyGlew/Ag-stuff/wiki) [...](https://github.com/AndyGlew/Ag-stuff/wiki/Ag-links)| 
+| [Ri5](https://github.com/AndyGlew/Ri5-stuff/wiki) [...](https://github.com/AndyGlew/Ag-stuff/wiki/Ri5-links)|
+| [ca.n](https://github.com/AndyGlew/comp-arch.net/wiki) [...](https://github.com/AndyGlew/Ag-stuff/wiki/Comp-Arch-links)|
+| <em><b>[Common Sidebar](https://github.com/AndyGlew/Ag-stuff/wiki/Ag-Common-Sidebar-and-Footer)</b></em> |
+</li>
+
+Here is the common footer content
+<li>
+Ag-stuff wiki common footer: Jump to:
+| This wiki (+repo?)     | [wiki](Home)           | [TOC](TOC---Table-of-Contents) | [repo](..) | 
+| -------------|-------------| -----|---|
+| Ag-stuff absolute      | [wiki](https://github.com/AndyGlew/Ag-stuff/wiki) | [TOC](https://github.com/AndyGlew/Ag-stuff/wiki/TOC---Table-of-Contents) | [repo](https://github.com/AndyGlew/Ag-stuff/wiki) |
+| Ri5-stuff absolute      | [wiki](https://github.com/AndyGlew/Ri5-stuff/wiki) | [TOC](https://github.com/AndyGlew/Ri5-stuff/wiki/TOC---Table-of-Contents) | [repo](https://github.com/AndyGlew/Ri5-stuff/wiki) |
+</li>
+
+
+
+
