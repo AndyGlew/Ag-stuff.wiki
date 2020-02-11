@@ -1,3 +1,6 @@
+
+# Common Stuff
+
 I (try to) use similar, possibly identical, sidebars and footers in several of my GitHub wikis.
 
 Unfortunately, the GitHub wikis do not have transclusion AFAICT, neither locally nor across wikis. So I cannot arrange for all of these GitHub wikis' sidebars to point to the same source.
@@ -5,6 +8,8 @@ Unfortunately, the GitHub wikis do not have transclusion AFAICT, neither locally
 I therefore replicate by copying. I provide a link to this [[Ag Common Sidebar and Footer]] page in my [Ag-stuff](https://github.com/AndyGlew/Ag-stuff/wiki), at tghe top of each sidebar and footer.
 
 (TBD: eventually, scripts to automatically do this copying, although not in real time if I cannot tweak the GH wiki. This should be an example of the [[link/cache/update protocol]].)
+
+# Common Content
 
 Here is the common sidebar content (remove the > block quotes that set it apart):
 
@@ -27,6 +32,11 @@ Here is the common footer content (remove the > block quotes that set it apart):
 >| Ag-stuff absolute      | [wiki](https://github.com/AndyGlew/Ag-stuff/wiki) | [TOC](https://github.com/AndyGlew/Ag-stuff/wiki/TOC---Table-of-Contents) | [repo](https://github.com/AndyGlew/Ag-stuff/wiki) |
 >| Ri5-stuff absolute      | [wiki](https://github.com/AndyGlew/Ri5-stuff/wiki) | [TOC](https://github.com/AndyGlew/Ri5-stuff/wiki/TOC---Table-of-Contents) | [repo](https://github.com/AndyGlew/Ri5-stuff/wiki) |
 </ul>
+
+# Where used
+
+| Ag-stuff | [_Sidebar](https://github.com/AndyGlew/Ag-stuff/wiki/_Sidebar) | [_Footer](https://github.com/AndyGlew/Ag-stuff/wiki/_Footer) |
+
 
 
 
