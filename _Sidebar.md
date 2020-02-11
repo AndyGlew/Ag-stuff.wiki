@@ -1,4 +1,4 @@
-| <em>[This repo](..)</em> |
+| <em>[This wiki](..)<br/>+ [repo?](https://github.com/AndyGlew/Ag-stuff/wiki/wiki-+-repo)</em> |
 |---|
 | [wiki](Home)           |
 | [TOC](TOC---Table-of-Contents) |
