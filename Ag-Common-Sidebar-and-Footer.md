@@ -4,9 +4,11 @@
 I (try to) use similar, possibly identical, sidebars and footers in several of my GitHub wikis.
 (And I will probably try to share other support stuff, as I find out what other support stuff the GitHub wiki uses.)
 
+> What I really want is an iframe mechanism to view my GitHub wiki pages, so I can have my tools at hand, strip out the Github clutter, without forcing my preferences on others. (Like I used to have in other wikis.)
+
 Unfortunately, the GitHub wikis do not have transclusion AFAICT, neither locally nor across wikis. So I cannot arrange for all of these GitHub wikis' sidebars to point to the same source.
 
-I therefore replicate by copying. I provide a link to this [[Ag Common Sidebar and Footer]] page in my [Ag-stuff](https://github.com/AndyGlew/Ag-stuff/wiki), at tghe top of each sidebar and footer.
+I therefore replicate by copying. I provide a link to this [[Ag Common Sidebar and Footer]] page in my [Ag-stuff](https://github.com/AndyGlew/Ag-stuff/wiki), at the top of each sidebar and footer.
 
 (TBD: eventually, scripts to automatically do this copying, although not in real time if I cannot tweak the GH wiki. This should be an example of the [[link/cache/update protocol]].)
 
