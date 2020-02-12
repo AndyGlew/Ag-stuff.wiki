@@ -16,6 +16,9 @@ As I start using the GitHub wiki I'm impelled to make many complaints, marked as
 
 ## Q: is there a page tree display in the GitHub wiki?
 
+Not AFAICT.  So I've started reviving for the umpteenth time my old scripts to do this, cloning or updating the wiki (thank goodness it is in git), running the script, and then pushing back.
+
+
 
 ## [[Link syntax on the GitHub wiki (Markdown)]]
 
