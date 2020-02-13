@@ -58,7 +58,9 @@ IIRC you can copy/paste into the GitHub wiki. Why not into the issue tracker?
 (Yeah, yeah, file size, malware, ...)
 
 
+### GitHub issue tracker not off-line?
 
+I'd like to be able to create issues off-line just like I can edit the wiki and source code.
 
 
 
