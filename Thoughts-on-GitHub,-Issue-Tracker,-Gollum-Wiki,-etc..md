@@ -1,0 +1,60 @@
+
+* [[Playing with Github wiki (Gollum) features]]
+
+* [[WORKAROUND: linking between GitHub issue tracker and wiki]]
+
+### Bitching
+
+... I thought that speech recognition wasn't working, but it seems that something in the speech recognition system had stopped.
+
+As I start using the GitHub wiki I'm impelled to make many complaints, marked as "GitHub wiki bitch"and similar such.
+
+### Q: is there a page tree display in the GitHub wiki?
+
+Not AFAICT.  So I've started reviving for the umpteenth time my old scripts to do this, cloning or updating the wiki (thank goodness it is in git), running the script, and then pushing back.
+
+
+
+### [[Link syntax on the GitHub wiki (Markdown)]]
+
+CONCLUSION:
+* I prefer to use Markdown syntax, because it knows how to color [[links to pages that do not exist yet]] red.
+* I would like to use AsciiDoc, but the AsciiDoc link/cross reference syntax is clumsy
+
+GitHub Wiki bitch:
+* not only does it seem that links break when their target page name changes
+* but there doesn't seem to be auto complete when using the pseudo-GUI link facility?
+* I guess I've been spoiled by Confluence
+* but at least I'll have this when I returned to editing these things in Emacs
+
+### Q GitHub Issue Tracker: want 2nd line quick summary, below title
+
+E.g. in https://github.com/AndyGlew/Ri5-stuff/issues/2
+
+The issue title started as
+* Verify that the recommended [[partial instruction completion loop constructs]] for CMOs operate correctly if optional prefetches or hints are treated as NOPs.
+But I like having a quick status at the top
+* A: not for the POR [hi,lo] form. The nbytes forms could work, but are not POR
+
+Placing the status in the title sucks
+* Verify that the recommended [[partial instruction completion loop constructs]] for CMOs operate correctly if optional prefetches or hints are treated as NOPs. (A: not for the POR [hi,lo] form. The nbytes forms could work, but are not POR) 
+
+I really want a one line title, and a one line quick summary.
+
+Sure, the information should be somewhere in the comment history. But I'd like to see it near the top, for standard reports. Having to search for comment history sucks, especially if somebody wants to add comments after the final resolution is been decided. As in all things, it is possible this issue tracker has this feature, and I may not have found it yet.
+
+### GitHub issue tracker links to GitHub wiki are inconvenient
+
+Enough said
+
+
+
+
+
+
+
+
+
+
+
+
