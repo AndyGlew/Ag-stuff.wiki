@@ -47,6 +47,15 @@ Sure, the information should be somewhere in the comment history. But I'd like t
 
 Enough said
 
+### Copy/paste screen-snips into GitHub issue tracker
+
+Like, if you want to report a bug in formatting, that you can only see in the screen-snipper.
+
+Yeah, I'm to blow the lazy to put into a file and then upload link to it. Copy/paste is a heck of a lot faster, and produces more high-quality bugs than having the level of indirection.
+
+IIRC you can copy/paste into the GitHub wiki. Why not into the issue tracker?
+
+(Yeah, yeah, file size, malware, ...)
 
 
 
