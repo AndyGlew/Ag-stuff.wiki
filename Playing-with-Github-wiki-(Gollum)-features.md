@@ -139,6 +139,10 @@ Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, tur
 Now I'm going to try to change the indentation between successive lines.
 above was the 1st, and this is the 2nd, line that is completely left aligned.
     This is the 3rd line, but it is the gun indented in the input text.
+
+   Here is a paragraph
+   that is completely indented, 
+   from the very beginning.
 ~~~
 
 giving:
@@ -161,3 +165,12 @@ Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, tur
 Now I'm going to try to change the indentation between successive lines.
 above was the 1st, and this is the 2nd, line that is completely left aligned.
     This is the 3rd line, but it is the gun indented in the input text.
+
+   Here is a paragraph
+   that is completely indented, 
+   from the very beginning.
+
+CONCLUSIONS:
+* blank lines seem to be the main paragraph separator
+   * except for syntax like * for bullets and # for headings
+* indentation in the source text seems to be ignored, which can make for easier reading
