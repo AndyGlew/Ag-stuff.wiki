@@ -192,6 +192,13 @@ NOT TRUE: The mechanism may be YAML FrontMatter (as below)
 
 See https://github.com/gollum/gollum/wiki/5.0-release-notes#Support-for-redirects
 
+Gollum 5.x now supports redirects. This works via a YAML file called [[.redirects.gollum]] which should be located in and committed to the root of the gollum repository. Redirects are automatically added after page renames. They may also be added manually by adding entries to the YAML file directly. The format is a straightforward hash with format old_path: new_path:
+
+---
+Home.old.md: Home.md
+subdir/Home.md: Home.md
+tobemoved.md: wastobemoved.md
+
 # YAML FrontMatter
 
 https://github.com/gollum/gollum/wiki/5.0-release-notes#metadata-yaml-frontmatter
