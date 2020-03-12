@@ -175,9 +175,33 @@ CONCLUSIONS:
    * except for syntax like * for bullets and # for headings
 * indentation in the source text seems to be ignored, which can make for easier reading
 
+# OK: [[HTML tables]] 
 
 # Redirects
 
-# OK: [[HTML tables]] 
+I would like to have redirects e.g. for page aliasing.
+
+This has been discussed in 	
+
+   <https://github.com/gollum/gollum/issues/1023>: 
+   This functionality has been implemented in the 5.x branch.
+
+but it appears not to be installed in the GitHub wiki.
+
+NOT TRUE: The mechanism may be YAML FrontMatter (as below)
+
+See https://github.com/gollum/gollum/wiki/5.0-release-notes#Support-for-redirects
 
 # YAML FrontMatter
+
+https://github.com/gollum/gollum/wiki/5.0-release-notes#metadata-yaml-frontmatter
+
+---
+key: value
+title: see Custom titles
+display_metadata: false
+header_enum: see Header counting
+---
+
+
+# Rest of the document here
