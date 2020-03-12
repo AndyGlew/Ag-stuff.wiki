@@ -174,3 +174,10 @@ CONCLUSIONS:
 * blank lines seem to be the main paragraph separator
    * except for syntax like * for bullets and # for headings
 * indentation in the source text seems to be ignored, which can make for easier reading
+
+
+# Redirects
+
+# OK: [[HTML tables]] 
+
+# YAML FrontMatter
