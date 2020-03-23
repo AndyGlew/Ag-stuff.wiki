@@ -62,6 +62,15 @@ IIRC you can copy/paste into the GitHub wiki. Why not into the issue tracker?
 
 I'd like to be able to create issues off-line just like I can edit the wiki and source code.
 
+# Attaching Diagrams and Other Files
+
+I think diagrams are really, Really, REALLY important for computer architecture.
+
+For that matter, I think comparative tables are also important. Although one can create tables using the GitHub wiki, other table editors are much better. Starting off with spreadsheets like Excel or Google sheets, but also extending to other wiki tables where you can sort and rearrange fields.
+
+Unfortunately, one cannot attach special file types like images directly to the GitHub wiki. One can link to images, e.g. stored in the actual repository. But that loses the benefit of version control within the wiki. One must rely on the version control within the repository. Which is not necessarily in sync with the wiki.
+
+
 
 
 
