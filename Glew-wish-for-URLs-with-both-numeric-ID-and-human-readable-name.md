@@ -1,5 +1,5 @@
 Classic wiki URLs are somewhat human readable:
-* ttps://github.com/AndyGlew/Ag-stuff/wiki/Glew-wish-for-URLs-with-both-numeric-ID-and-human-readable-name
+* https://github.com/AndyGlew/Ag-stuff/wiki/Glew-wish-for-URLs-with-both-numeric-ID-and-human-readable-name
 
 Many "modern" apps put some sort of pseudo numeric ID in the URL:
 * e.g. Google Docs:  https://docs.google.com/document/d/1n_AzMTsszlqmtm909s94gKBzX-uV63EGu3SkQh8rfXE/edit?usp=sharing
@@ -27,8 +27,7 @@ That could be done… It might even be the easiest thing to be done… But it mi
 
 Furthermore, if a page is cloned, i.e. if two copies of the page are created, and then diverged, the (pnID, human-readable-name) pair may help track links across such clone/divergence.
 
+--
 
-
-
-
-if the human readable name was
+See: 
+* [[Glew wish for punctuation in URLs]]
