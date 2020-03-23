@@ -70,7 +70,8 @@ For that matter, I think comparative tables are also important. Although one can
 
 Unfortunately, one cannot attach special file types like images directly to the GitHub wiki. One can link to images, e.g. stored in the actual repository. But that loses the benefit of version control within the wiki. One must rely on the version control within the repository. Which is not necessarily in sync with the wiki.
 
-
+Anyway:
+* https://help.github.com/en/github/building-a-strong-community/editing-wiki-content#adding-images
 
 
 
