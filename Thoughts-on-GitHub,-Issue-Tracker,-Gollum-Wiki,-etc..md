@@ -62,7 +62,8 @@ IIRC you can copy/paste into the GitHub wiki. Why not into the issue tracker?
 
 I'd like to be able to create issues off-line just like I can edit the wiki and source code.
 
-# Attaching Diagrams and Other Files
+
+# Attaching Diagrams and Other Files on the Github 
 
 I think diagrams are really, Really, REALLY important for computer architecture.
 
@@ -73,8 +74,10 @@ Unfortunately, one cannot attach special file types like images directly to the 
 Anyway:
 * https://help.github.com/en/github/building-a-strong-community/editing-wiki-content#adding-images
 
+Here's a first attempt at linking to shared LucidChart diagram:
 
-
+* https://www.lucidchart.com/invitations/accept/93102b18-e989-4590-8ee7-cd7b066389e6
+  * note: I need to pretty up
 
 
 
