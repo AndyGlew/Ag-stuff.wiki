@@ -21,6 +21,12 @@ It's not pretty, but it sometimes works.
 
 At other times and places I have used  dashes(hyphens)  [[Glew wish - punctuation in URLs]]
 - but that gets ugly given some algorithms for URLifying names, e.g. converting blanks to underscores or dashes(hyphens), to avoid ugly %20 codes in the URL.
+* In particular, the GitHub wiki, originally based on Gollum, converts spaces the dashes, and including a dash in such a name results in a triple dash
+  * https://github.com/AndyGlew/Ag-stuff/wiki/Glew-wish---punctuation-in-URLs
+* triple dash is not so bad, but still other wikis s/--*/-/, i.e. convert multi dash sequences to a single dash
 
+Anyway, just saying: this is why you will sometimes see me call pages by somewhat uncomfortable names like [[Glew wish for punctuation in URLs]]
+
+I've also tried saying "I wish for punctuation in URLs", and "wish there was punctuation in URLs" and ...
 
 
