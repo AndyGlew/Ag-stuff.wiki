@@ -1,0 +1,24 @@
+I really wish that this page could be 
+* [[Glew wish: punctuation in URLs]]
+* https://github.com/AndyGlew/Ag-stuff/wiki/Glew-wish:-punctuation-in-URLs
+instead of
+* https://github.com/AndyGlew/Ag-stuff/wiki/Glew-wish-for-punctuation-in-URLs
+
+I understand why cannot allow arbitrary characters.  I have read the RFCs.
+
+So this page is really explaining a personal kluge:
+
+Often I want to create a wiki page whose name begins with a tag followed by a colon, like
+* [[Glew wish: punctuation in URLs]]
+
+Since colons are not allowed in the actual URL, and since I like human readable URLs, I will often say
+* [[Glew wish for punctuation in URLs]]
+i.e. "tag for" replaces "tag:"
+
+It's not pretty, but it sometimes works.
+
+At other times and places I have used  dashes(hyphens)  [[Glew wish - punctuation in URLs]]
+- but that gets ugly given some algorithms for URLifying names, e.g. converting blanks to underscores or dashes(hyphens), to avoid ugly %20 codes in the URL.
+
+
+
