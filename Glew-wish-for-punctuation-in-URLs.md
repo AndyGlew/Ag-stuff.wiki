@@ -1,6 +1,8 @@
 I really wish that this page could be 
 * [[Glew wish: punctuation in URLs]]
+   * not https://github.com/AndyGlew/Ag-stuff/wiki/Glew-wish%3A-punctuation-in-URLs
 * https://github.com/AndyGlew/Ag-stuff/wiki/Glew-wish:-punctuation-in-URLs
+   * wait - the GitHub wiki accepts that, or at least permits a colon/: when it is recognizing a URL, it just doesn't generate that [[Glew-wish:-punctuation-in-URLs]]
 instead of
 * https://github.com/AndyGlew/Ag-stuff/wiki/Glew-wish-for-punctuation-in-URLs
 
