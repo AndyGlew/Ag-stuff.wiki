@@ -78,7 +78,7 @@ Here's a first attempt at linking to shared LucidChart diagram:
 
 * https://www.lucidchart.com/documents/view/1bc0ecd7-846c-4973-b81f-a13c19cdc831
   * note: needs prettification
-    * [[Glew wish: links with both numeric ID and human readable name]]
+    * [[Glew wish for links with both numeric ID and human readable name]]
 
 
 
