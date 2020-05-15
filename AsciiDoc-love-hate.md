@@ -1,0 +1,59 @@
+# Snark
+
+When I first wrote this page, where I first linked to it, I said:
+* AsciiDoc is supposedly the RISC-V standard documentation forward going forward.
+And rather snarkily I added
+* Too bad.
+
+(As of 5/15 I still say that.)
+
+Let me be fair: every tech pubs system has problems. AsciiDoc is better than many of the alternatives. But still, it frustrates me. And I am rather sick and tired of a proliferation of different tech pubs and markup languages, all of which are slightly different, none of which have all the features I want in one place.
+
+# Good: Large Documents
+
+AsciiDoc can create large documents, better than various wiki oriented markup languages like Markdown.
+
+# Bad: AsciiDoc not good for wikis 
+
+Although GitHub's wiki allows wiki pages to be written in AsciiDoc as well as several other formats of markup like Markdown, AsciiDoc is the ugliest and clumsiness of those flavors.
+
+AsciiDoc link syntax is obviously designed primarily for links inside the current document or page: <<Internal Cross references>>. GOOD, this is reasonably compact.
+
+# GOOD: Customizing the Cross Reference Text
+
+https://asciidoctor.org/docs/user-manual/#customizing-the-cross-reference-text
+
+   [reftext="Installation Procedure"]
+   === Installation
+
+takes an internal cross reference <<Internal>>
+and expands it to "Installation Procedure:.
+
+This is good - better than the standard wiki practice of having alternate text at the use site, but only at the use site.
+
+With ascii doc you can use the original text, eg the section name,
+overriode at the user site,
+or have a standard expansion distinct from the section name
+
+# BAD: list syntax
+
+AsciiDoc indented list syntax is
+
+   \* H1
+   \** H2
+   \*** H3
+
+i.e. numbers of *s is heading level.
+
+Compare to MarkDown's use of indentation 
+
+   \* H1
+      \* H2
+          \* H3
+
+although at least AsciiDoc tolerates such indentation 
+
+   \* H1
+      \** H2
+         \*** H3
+
