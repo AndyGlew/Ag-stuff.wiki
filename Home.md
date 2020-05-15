@@ -4,6 +4,10 @@ Moved from https://github.com/AndyGlew/Ri5-stuff/wiki/Home---Ri5-stuff---=:--And
 
 See [[AndyGlew locations on GitHub]]
 
+## [[AsciiDoc love hate]]
+AsciiDoc is supposedly the RISC-V standard documentation forward going forward.
+Too bad.
+
 ## [[Thoughts on GitHub, Issue Tracker, Gollum Wiki, etc.]]
 
 ## Terminology (Glewisms)
