@@ -76,6 +76,6 @@ rather than note
 
 which latter is
 
-    sentence
-    * item1
-    * item2
+   sentence
+   * item1
+   * item2
