@@ -39,15 +39,15 @@ or have a standard expansion distinct from the section name
 
 AsciiDoc indented list syntax is
 
->   * H1
->   ** H2
->   *** H3
+    * H1
+    ** H2
+    *** H3
 
 i.e. numbers of *s is heading level.
 
 Compare to MarkDown's use of indentation 
 
->   * H1
+>   \* H1
 >      * H2
 >          * H3
 
