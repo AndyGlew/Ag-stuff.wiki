@@ -79,3 +79,17 @@ which latter is
    sentence
    * item1
    * item2
+
+(Although I do wish there was a space between the sentence and the beginning of a list, but that's an output formatting, and is often just the property of the HTML browser or CSS.)
+
+
+# Gratuitous difference in link syntax
+
+Many, many wikis use `[[link]]` to crtae a link.
+
+AsciiDoc reverses this, using double square brackets to define `[[achor]]`
+and double angle brackets for `<<link>>`
+
+In itself not a bad problem, but gratuitous, different from so many other markup languages.
+
+
