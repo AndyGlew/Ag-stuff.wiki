@@ -47,15 +47,35 @@ i.e. numbers of *s is heading level.
 
 Compare to MarkDown's use of indentation 
 
->   \* H1
->      * H2
->          * H3
+    * H1
+      * H2
+         * H3
 
 although at least AsciiDoc tolerates such indentation 
 
-   * H1
-      ** H2
-         *** H3
+    * H1
+       ** H2
+          *** H3
 
 Still, I hate having to count asterisks.
 
+# BAD: AsciiDoc requires lots of vertical space
+
+The standard answer the problems in AsciiDoc is to add a blank line. E.g. a blank line between a sentence fronting a list:
+
+    sentence
+
+    * item1
+    * item2
+
+rather than note
+
+    sentence
+    * item1
+    * item2
+
+which latter is
+
+    sentence
+    * item1
+    * item2
