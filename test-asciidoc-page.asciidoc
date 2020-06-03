@@ -1,0 +1,1 @@
+This is a sample asciidoc page, for testing crap.
