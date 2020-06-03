@@ -1,1 +1,5 @@
 This is a sample asciidoc page, for testing crap.
+
+I really want a compact link syntax like `[[link]]`
+
+Link to markdown page link:[AsciiDoc-love-hate] - no, I think this thinks its a section
