@@ -83,13 +83,20 @@ which latter is
 (Although I do wish there was a space between the sentence and the beginning of a list, but that's an output formatting, and is often just the property of the HTML browser or CSS.)
 
 
-# Gratuitous difference in link syntax
+# Compact links
+Many, many wikis use double square brackets to create a `[[link]]` to create a link whose page is derived from the link text - either exactly, or by a simple transformation such as blanks->_ or -,  URL encoding, etc.
 
-Many, many wikis use `[[link]]` to crtae a link.
-
-AsciiDoc reverses this, using double square brackets to define `[[achor]]`
-and double angle brackets for `<<link>>`
+AsciiDoc reverses this, using double square brackets to define `[[target-anchor]]`
+and double angle brackets for `<<link>>`. And these links are cross refgrence only, in the same document.
 
 In itself not a bad problem, but gratuitous, different from so many other markup languages.
+
+GitHub Flavored Markdown (GFM) does not officially support the double square bracket syntax,
+per specs that I have been able to find,
+but on the actual github wiki it is supported.
+
+See `[[test asciidoc page]]` --> [[test asciidoc page]].
+
+See `[test asciidoc page]()` --> [test asciidoc page]().
 
 
