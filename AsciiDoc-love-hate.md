@@ -83,11 +83,14 @@ which latter is
 (Although I do wish there was a space between the sentence and the beginning of a list, but that's an output formatting, and is often just the property of the HTML browser or CSS.)
 
 
-# Compact links
+#  BAD: Compact links
 Many, many wikis use double square brackets to create a `[[link]]` to create a link whose page is derived from the link text - either exactly, or by a simple transformation such as blanks->_ or -,  URL encoding, etc.
 
-AsciiDoc reverses this, using double square brackets to define `[[target-anchor]]`
-and double angle brackets for `<<link>>`. And these links are cross reference only, in the same document.
+AsciiDoc does not seem to have any such compact link format
+
+AsciiDoc uses double square brackets to define `[[target-anchor]]`,
+so  there would need to be some other syntax.
+ AsciiDoc  uses double angle brackets for `<<link>>`. But these links are cross reference only, in the same document.
 
 In itself not a bad problem, but gratuitous, different from so many other markup languages.
 
@@ -95,13 +98,14 @@ GitHub Flavored Markdown (GFM) does not officially support the double square bra
 per specs that I have been able to find,
 but on the actual github wiki it is supported.
 
-# Primitive Preprocessor - no else?
+# BAD: Primitive Preprocessor - no else?
 
 Per https://asciidoctor.org/docs/user-manual/#conditional-preprocessor-directives
 AsciiDoctor supports preprocessor directives ifdef/ifndef/ifeval.  But not else or elsif.
 
 Nuff said.  Shortsighted idiots.
 
+#
 
 
 
