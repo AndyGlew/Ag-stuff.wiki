@@ -92,11 +92,11 @@ AsciiDoc uses double square brackets to define `[[target-anchor]]`,
 so  there would need to be some other syntax.
  AsciiDoc  uses double angle brackets for `<<link>>`. But these links are cross reference only, in the same document.
 
-In itself not a bad problem, but gratuitous, different from so many other markup languages.
 
 GitHub Flavored Markdown (GFM) does not officially support the double square bracket syntax,
 per specs that I have been able to find,
 but on the actual github wiki it is supported.
+Unfortunately, the cramdown tool that converts GFM to AsciiDoc does not understand double square bracket links.
 
 # BAD: Primitive Preprocessor - no else?
 
@@ -105,7 +105,8 @@ AsciiDoctor supports preprocessor directives ifdef/ifndef/ifeval.  But not else 
 
 Nuff said.  Shortsighted idiots.
 
-#
+# BAD:  Maximum 5 levels of section numbering ! :-(
 
+I like using  Dewey decimal section numbering, to help me understand structure my document. Sure, tech writers say that  should not have any more than 3 or 4 levels of sections in a release document, but while  you are refactoring ...
 
-
+Because of this I feel compelled to flatten a logical tree structure to avoid overly deep sections.Him
