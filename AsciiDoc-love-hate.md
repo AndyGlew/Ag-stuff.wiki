@@ -87,7 +87,7 @@ which latter is
 Many, many wikis use double square brackets to create a `[[link]]` to create a link whose page is derived from the link text - either exactly, or by a simple transformation such as blanks->_ or -,  URL encoding, etc.
 
 AsciiDoc reverses this, using double square brackets to define `[[target-anchor]]`
-and double angle brackets for `<<link>>`. And these links are cross refgrence only, in the same document.
+and double angle brackets for `<<link>>`. And these links are cross reference only, in the same document.
 
 In itself not a bad problem, but gratuitous, different from so many other markup languages.
 
@@ -95,8 +95,13 @@ GitHub Flavored Markdown (GFM) does not officially support the double square bra
 per specs that I have been able to find,
 but on the actual github wiki it is supported.
 
-See `[[test asciidoc page]]` --> [[test asciidoc page]].
+# Primitive Preprocessor - no else?
 
-See `[test asciidoc page]()` --> [test asciidoc page]().
+Per https://asciidoctor.org/docs/user-manual/#conditional-preprocessor-directives
+AsciiDoctor supports preprocessor directives ifdef/ifndef/ifeval.  But not else or elsif.
+
+Nuff said.  Shortsighted idiots.
+
+
 
 
