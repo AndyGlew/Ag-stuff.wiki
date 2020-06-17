@@ -35,6 +35,7 @@ Provide both, for those who do not care about efficient errors...
 
 ****
 Sidebar
+
 [discrete]
 == Discrete heading
 
