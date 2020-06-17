@@ -13,7 +13,7 @@ Let me be fair: every tech pubs system has problems. AsciiDoc is better than man
 
 AsciiDoc can create large documents, better than various wiki oriented markup languages like Markdown.
 
-# Bad: [[AsciiDoc weak for technical documents with interleaved content like spec/rationale]]
+# Bad: [[AsciiDoc weak for technical documents with interleaved content like spec and rationale]]
 
 See separate page.
 
