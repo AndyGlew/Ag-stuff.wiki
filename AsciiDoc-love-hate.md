@@ -17,6 +17,32 @@ AsciiDoc can create large documents, better than various wiki oriented markup la
 
 See separate page.
 
+# Bad: block markers are DELIM...DELIM, not matching OPEN...CLOSE
+
+AsciiDoc blocks are delimited by things like `***`.
+The same delimiter is used to open and close a block.
+
+It is very annoying when you accidentally mismatch - the rest of the document is rendered out-of-phase.
+
+Syntaxes that have matching open and close delimiters of opposite polarity catch such errors.
+
+One of the most general such is XML's <tag>...</tag>
+but asciidoc considers that too verbose.
+
+still, something like '****' ... '/****' or ".****" might help.
+
+Provide both, for those who do not care about efficient errors...
+
+****
+Sidebar
+[discrete]
+== Discrete heading
+
+blah
+****
+
+
+
 # Bad: AsciiDoc not good for wikis 
 
 Although GitHub's wiki allows wiki pages to be written in AsciiDoc as well as several other formats of markup like Markdown, AsciiDoc is the ugliest and clumsiness of those flavors.
@@ -113,4 +139,4 @@ Nuff said.  Shortsighted idiots.
 
 I like using  Dewey decimal section numbering, to help me understand structure my document. Sure, tech writers say that  should not have any more than 3 or 4 levels of sections in a release document, but while  you are refactoring ...
 
-Because of this I feel compelled to flatten a logical tree structure to avoid overly deep sections.Him
+Because of this I feel compelled to flatten a logical tree structure to avoid overly deep sections.
