@@ -33,13 +33,20 @@ still, something like '****' ... '/****' or ".****" might help.
 
 Provide both, for those who do not care about efficient errors...
 
-****
-Sidebar
+# Bad: Discrete Headings not Working
 
-[discrete]
-== Discrete heading
+The example below does not work, taken from 
+https://asciidoctor.org/docs/user-manual/#discrete-headings
 
-blah
+(this is probably just cygwin having an old version of asciidoctor.  recording nevertheless for me to verify in future.)
+
+**** 
+Discrete headings are useful for making headings inside of other blocks, like this sidebar.
+
+[discrete] 
+== Discrete Heading 
+
+Discrete headings can be used where sections are not permitted.
 ****
 
 
