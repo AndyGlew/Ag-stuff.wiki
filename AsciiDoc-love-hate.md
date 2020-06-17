@@ -5,13 +5,17 @@ When I first wrote this page, where I first linked to it, I said:
 And rather snarkily I added
 * Too bad.
 
-(As of 5/15 I still say that.)
+(As of 5/15 I still say that.) (Still bitching 6/17.)
 
 Let me be fair: every tech pubs system has problems. AsciiDoc is better than many of the alternatives. But still, it frustrates me. And I am rather sick and tired of a proliferation of different tech pubs and markup languages, all of which are slightly different, none of which have all the features I want in one place.
 
 # Good: Large Documents
 
 AsciiDoc can create large documents, better than various wiki oriented markup languages like Markdown.
+
+# Bad: [[AsciiDoc weak for technical documents with interleaved content like spec/rationale]]
+
+See separate page.
 
 # Bad: AsciiDoc not good for wikis 
 
