@@ -1,7 +1,7 @@
 There are many  different tools where you can discuss, record, and/or track work in progress. These include
 * issue trackers
 * mailing lists
- and probably less common
+and probably less common
 * wikis
 * fora such as website forums, newsgroups, notes files
 * shared file systems 
@@ -11,21 +11,23 @@ Each has their own pros and cons. Many projects use more than one.
 Here ([[Recording and Tracking Work In Progress: Issue Trackers, Mailing Lists, Wikis, etc]]
 I discuss them,  and espouse my personal [[BKMs]].
 
-##  table of contents
+**  table of contents
 
 __TOC__
 
-## discussion versus tracking (issues and resolution) versus reference
+** discussion versus tracking (issues and resolution) versus reference
 
-Discussion:  participants in a project discuss aspects of the project.  e.g. in meetings, email,  use groups, website for -  and also in tools that are not necessarily the best such discussions.  It is great to archive  discussions, e.g. to automatically save email in a web.accessible place.   but such archives aren't good for everything. Discussions are great. However, discussions meander and fork.   witness how often subject lines do not correspond to the contents of the message.   In a mailing list  it is often hard to  figure out what the final resolution of an issue is.   Even if you have a convention like sending out email  with the title "RESOLVED: ...",  frequently  there will be responses to such  emails that often have nothing to do with the resolution. Moreover, there will frequently be multiple responses.
+*Discussion*:  participants in a project discuss aspects of the project.  e.g. in meetings, email,  use groups, website for -  and also in tools that are not necessarily the best such discussions.  It is great to archive  discussions, e.g. to automatically save email in a web.accessible place.   but such archives aren't good for everything. Discussions are great. However, discussions meander and fork.   witness how often subject lines do not correspond to the contents of the message.   In a mailing list  it is often hard to  figure out what the final resolution of an issue is.   Even if you have a convention like sending out email  with the title "RESOLVED: ...",  frequently  there will be responses to such  emails that often have nothing to do with the resolution. Moreover, there will frequently be multiple responses.
 
-Projects often need  to track particular issues, and track  whether they have been resolved or not.  While you can start discussions about issues in  tools optimized for discussion, such as a mailing list, it is good to have a special purpose tool like an issue tracker  where you can see a list of all issues,  whether they have been resolved  or not, who is assigned to work on something, whether they had been deferred to the future, etc.
+*Issue Tracking*: Projects often need  to track particular issues, and track  whether they have been resolved or not.  While you can start discussions about issues in  tools optimized for discussion, such as a mailing list, it is good to have a special purpose tool like an issue tracker  where you can see a list of all issues,  whether they have been resolved  or not, who is assigned to work on something, whether they had been deferred to the future, etc.
+
+BTW, I  much prefer "issue tracking" to "bug tracking".   sometimes issues are not bugs,  but for the most part all bugs are issues that need to be resolved, although  frequently the resolution is trivial.
 
 Discussions (email,  newsgroups)  and Issues (JIRA, etc.)  need weak names.    most of us don't even think about email items as having names, although of course they need unique identifiers in the email software. Subject lines are great, but subject lines are far from unique.   Issue trackers typically assign  issue numbers sequentially, albeit possibly in certain groups or topics. Issues can have subject lines, but again they might not be unique. 
 
-But there is more to projects than just issues and resolutions.   There is also reference material.   There are FAQS ( Frequently Asked Questions).  There is rationale.  Long discussions in email or issue strings may be  summarized or boiled down.   Just like issues you want to find the final resolution, in such reference material you may want to find just a summary of the discussion, not the long history  of emails.
+But there is more to projects than just issues and resolutions.   There is also *reference* material.   There are FAQS ( Frequently Asked Questions).  There is rationale.  Long discussions in email or issue strings may be  summarized or boiled down.   Just like issues you want to find the final resolution, in such reference material you may want to find just a summary of the discussion, not the long history  of emails.
 
-Formal documentation and specifications  are  the ultimate references. Or at least they should be.   By this I include both drafts and actual published, ratified, accepted via various standardization group, documentation. However, formal documentation using techpubs tools such as LaTeX or AsciiDoc can be a real pain to maintain.   Often  a fairly expensive build process is necessary to create the reference from its component files.   Often the build process and/or techpubs tools require debugging.  I.e. overall formal documentation in things like LaTeX and AsciiDoc is often fairly heavyweight.    Even a single maintainer may not want to do it more than once a week or so, although it's great when you've got tools that automatically regenerate things like the PDF publication format from the LaTeX or AsciiDoc every time an edit is made.   Formal docs are usually best  managed with one or a few  editors per document, or at least per section or chapter.  multiple contributors may submit changes.
+*Formal documentation and specifications  are  the ultimate references. Or at least they should be.   By this I include both drafts and actual published, ratified, accepted via various standardization group, documentation. However, formal documentation using techpubs tools such as LaTeX or AsciiDoc can be a real pain to maintain.   Often  a fairly expensive build process is necessary to create the reference from its component files.   Often the build process and/or techpubs tools require debugging.  I.e. overall formal documentation in things like LaTeX and AsciiDoc is often fairly heavyweight.    Even a single maintainer may not want to do it more than once a week or so, although it's great when you've got tools that automatically regenerate things like the PDF publication format from the LaTeX or AsciiDoc every time an edit is made.   Formal docs are usually best  managed with one or a few  editors per document, or at least per section or chapter.  multiple contributors may submit changes.
 
 Shared file systems are also reference tools.   e.g. you can upload presentations or  benchmark reports.    however, shared file systems quickly become a collection of randomly named objects. Their organization, their relationship, can be hard to observe.  Shared file systems typically want strong names:  each object needs a unique name.   People adopt naming conventions like embedding dates or usernames in the filenames, but these conventions change over time.   You can use directory structure to provide some organization, but  that can be hard to maintain.   symlinks, etc., can provide more flexibility, but they are also hard to maintain.
 
@@ -51,7 +53,7 @@ Email archiving is great. but...   At the very least it should be possible to  l
 Email (archives) typically reflects a history. We  do not/should not go back and edit the email archives, or else the historical view is lost.    but the historical viewpoint is not the only viewpoint we want for project documentation
 
 
-## issue trackers
+** issue trackers
 
 Issue trackers like JIRA,  bugzilla,  and the GitHub  issue tracker,  do a better job than email of
 (a)  ensuring that things don't fall through the cracks
@@ -75,4 +77,61 @@ Similarly, although perhaps less important, it can be useful to be able to edit 
 
  Note: while it is important to be able to have the latest and greatest description of and resolution for an issue, it's also great to have the history. At the very least in a version control system. If not that, keep the sequential discussion.
 
- Observe:   whereas email is nothing except a sequence of historical items, issue trackers  may have such a sequence in the discussion, but also  have summaries of the latest and greatest. The hopefully final or at least test so far resolution.    Nearly all issue trackers have status, such as complete. IMHO it is best if issue trackers also have latest and greatest  text descriptions, although not all do.
+Observe:   whereas email is nothing except a sequence of historical items, issue trackers  may have such a sequence in the discussion, but also  have summaries of the latest and greatest. The hopefully final or at least test so far resolution.    Nearly all issue trackers have status, such as complete. IMHO it is best if issue trackers also have latest and greatest  text descriptions, although not all do.
+
+Most issue tracking systems assign  issue numbers sequentially,  although perhaps in several domains, possibly even hierarchically nested.   issues can be given names, but those names  may not be unique;  and keeping them unique may lead to very clumsy names, so issue numbers are  frequently the most convenient human accessible tracking  identifier.
+
+**  wikis
+
+Wikis are lightweight reference tools.   they are, or at least should be, easier to edit than formal documentation.  (Should be -  the term wiki is  inspired by  the Hawaiian term fast.   if it is not fast, it is not a wiki.)
+
+Wikis can be edited by a community, but they need not be
+
+Wiki pages are usually referenced by human readable names. As usual,  ideally in a nested hierarchical namespace, although that is unfortunately uncommon. (E.g.   Atlassian Confluence,  probably the most widely used commercial with you the moment, only has non-nested namespaces.  ditto Wikipedia.)
+
+IMHO  one of the most important things that make a wiki a wiki is that you can easily create references, including references to pages that do not exist yet.  the references typically use a human readable page name,  although it should also be easy  to  decouple the text that is displayed in the wiki page from the name of the page that it links to.
+
+Because wiki pages use a human readable page name, renaming pages is often an issue.  some wiki systems give you the option of doing a global search/replace when you change a human readable page name, but that doesn't help  links that are outside the scope of that search/replace -  e.g. in email, or your own notebook. Unique identifiers  for pages augmenting the human readable name,  numeric or hash,   are more resilient.   WYSIWYG wiki systems may hide that  from the user,  but the unique identifier may need to appear in a URL if web.accessible, although perhaps hidden in HTML <A>..</A>
+
+Because wiki pages are human readable they are more discoverable than  email archives and even issue trackers.   Wiki users can  often successfully guess what a page name should be.   Especially if they have  name completion.    wikis that have no hierarchy, however, are less discoverable than  filesystems or wikis with hierarchical names.  hierarchy improves discoverability.
+
+Unfortunately, wikis can often degrade and meander in much the way that email archives and issue trackers meander.   *wikis need maintenance*, organization and reorganization.   You don't talk about reorganizing an email archive.    Issue trackers have a relatively flat, sequential, namespace.    but wikis can be reorganized, just like any document. A wiki can have a logical organization that  links to both email archives and numbered issue tracking items.
+
+IMHO everything needs  History tracking. I.e. version control.  Wikis like anything else.   but whereas email archives are primarily  organized from  a historical  viewpoint, wikis are not. Wikis should be primarily organized in a logical manner. Issue trackers are a bit of both.
+
+** Other
+
+*** Newsgroups, Fora, versus Email
+
+There are other  tools optimize for discussions, including
+* USENET newsgroups, 
+* the original UIUC PLATO notesfiles (arguably the first online communities)
+*  many, many, many  website forums
+
+These are characterized by  weak naming, and a primarily historical point of view,  although frequently there is threading, whether by subject  or by " in response to"  links.
+
+Email is currently the least common denominator,  although in the early days of  net, before the World Wide Web, use groups probably were.
+
+Email is not always  archived  in a broadly accessible manner.   If email is not archived, then it is hard for a new user to go back through history.   
+
+Email is fundamentally point-to-point, with mailing lists as multicast. Newsgroups,  etc.,  are fundamentally multicast.    Nearly all newsgroups are archived in some manner, or at least have some recent history.
+
+If email is not archived, there is no way to link to it.  Even if email is archived, the link may not be apparent in the email that people receive. It may be necessary to go to the separate email archive tool to discover a link. That's a pain.   Ideally the  mailing list manager  will also embed at least a link to the archive system, and ideally a link to the individually archived email item.
+
+Tools such as newsgroups  usually make linking  more first-class.
+
+Website forum make linking intrinsic:  you can't be viewing a forum page on a website unless you have the URL to it.   However, some website managers do not make such URLs persistent,  i.e. they do not have permalinks.
+
+All discussions for and meander.     witness how often email subjects do not correspond to the message contents. Newsgroups have the same problem.    UIUC Plato notes files tried to limit the damage of such divergence, by preventing  arbitrary branching. A particular primary post could only have one sequential list of replies -  and in some configurations a branch off that main branch.   But higher degrees of branching required creating a new post.    also,   Plato permitted subjects to be changed, and subtrees (for the limited branching)   to be extracted.   i.e. Plato allowed some post factor reorganization, although it did not permit editing of content once posted[*].
+
+*** Blogs and Comments
+
+Blogs are another mixture.  Blogs are typically maintained by  a single user or a small community.   however, most blog software has a sequential discussion strain of responses attached to a particular blog post.
+
+
+
+
+
+
+
+
