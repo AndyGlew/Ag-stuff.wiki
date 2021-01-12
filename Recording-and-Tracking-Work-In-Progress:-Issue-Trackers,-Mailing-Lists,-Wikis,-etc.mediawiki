@@ -1,3 +1,4 @@
+== Many tools  for tracking and organizing work ==
 There are many  different tools where you can discuss, record, and/or track work in progress. These include
 * issue trackers
 * mailing lists
@@ -10,6 +11,24 @@ and probably less common
 Each has their own pros and cons. Many projects use more than one.
 Here ([[Recording and Tracking Work In Progress: Issue Trackers, Mailing Lists, Wikis, etc]]
 I discuss them,  and espouse my personal [[BKMs]].
+
+== Need Terminology ==
+
+I wish I had a good commonly recognized term for this sort of thing, but covers mailing lists, mailing list archives, wikis, other forums, etc.
+
+I often use the term "Personal Information Management (PIM)".  but that's personal, although most people seem to recognize.
+
+A term with the same acronym is "Project  Information Management (PIM",  but my experience is that fewer people are comfortable with that term.
+
+"Information Management"  is more generic, but often has a more specific meaning, particularly in the " Information Retrieval (IR)" community.
+
+Most of these systems need to have an element of  "hypertext",  but that's a particular technology used to implement such a system. Some systems are not hypertext,  I.e. some systems do not have links, at least  do not have links that are automatically understood by whatever software you are using. IMHO that is suboptimal, but it exists so "hypertext" is perhaps restrictive, particularly in a historical sense. Email especially frequently does not have links, in particular not links to other email messages.
+
+I am sometimes here saying email/issue/wiki  but this is particular software.  More generically "discussion/tracking/reference",  but again it is not a term that is obvious to most people.   plus, there are some categories of information that we would like to track, such as  calendars, that are not obviously covered by these terms.
+
+So: I don't have a good name, but I'm just gonna write this up anyway.
+
+
 
 ==  Table of Contents ==
 
@@ -179,3 +198,22 @@ Linking, Discoverability and browse ability are very much related.
 Linking means that you can establish a link, although the link may not be human readable.
 
 Discoverability and browse ability mean that you can find adjacent information in a human friendly manner.
+
+=== Content (> text) ===
+
+Many  innovations in such systems have occurred restricting themselves to text.   E.g. the very first wikis were purely textbased. Next comes uploading files and linking to them.   Far fewer systems allow  copy/paste of things like bitmap  images or vector drawings  into their content.  
+
+Uploading files and linking is a minimal capability, but it has its shortcomings. At the very least it requires a few extra steps. But also  it requires the user to manage uploaded filenames. Which themselves frequently decay,  in the sense that links to the may be lost, naming conventions may be lost, etc.  
+
+Object embedding can be very useful -  with copy/paste or at least drag-and-drop -  the user does not need to create a  name or link.   but obviously text-only systems have trouble with this.   
+
+E.g. GitHub wiki and issues cannot do embedded objects. They can link to uploaded files.   One of Atlassian Confluence's best advantages as a wiki is that it handles embedded objects. Last time I checked Atlassian JIRA does not handle embedded objects. Because of that limitation, I often created a wiki page in Confluence corresponding to  issues that were best described as lots of small bitmap images with the errors in the documentation highlighted.   Much faster than describing in ASCII text what the problem is;  faster than uploading and linking, especially when there are lots of small subproblems. And  you can always have a JIRA or bugzilla issue  link to such a wiki page. However, they don't live in the same system, so you can clone a repository but such information may actually disappear.  :-(
+
+One of the advantages of using email archives as the backing storage system is that  most modern email system support HTML, and many support embedded objects,  at least mime types.
+
+Unfortunately, some users are still using non-HTML email.   And even HTML email is inconsistently supported: many users report that they cannot read the HTML that Microsoft Outlook produces, even though they  read most other HTML email.
+
+Furthermore ... one must always be aware that embedded objects have security implications.    One might hope that bitmap objects are relatively secure, there have been bugs. Certainly embedded PDFs and power points and ... have had plenty of security bugs.   IMHO we must support advanced datatypes and embedded objects, but it's completely reasonable to ask "are you sure" before you display or otherwise interrogate such an email with embedded objects. God help us when just the mime header browser has security bugs  which has happened :-(
+
+
+
