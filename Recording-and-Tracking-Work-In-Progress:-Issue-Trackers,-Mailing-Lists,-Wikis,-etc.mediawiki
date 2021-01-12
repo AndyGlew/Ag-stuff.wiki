@@ -15,7 +15,7 @@ I discuss them,  and espouse my personal [[BKMs]].
 
 __TOC__
 
-##   discussion versus tracking (issues and resolution) versus reference
+## discussion versus tracking (issues and resolution) versus reference
 
 Discussion:  participants in a project discuss aspects of the project.  e.g. in meetings, email,  use groups, website for -  and also in tools that are not necessarily the best such discussions.  It is great to archive  discussions, e.g. to automatically save email in a web.accessible place.   but such archives aren't good for everything. Discussions are great. However, discussions meander and fork.   witness how often subject lines do not correspond to the contents of the message.   In a mailing list  it is often hard to  figure out what the final resolution of an issue is.   Even if you have a convention like sending out email  with the title "RESOLVED: ...",  frequently  there will be responses to such  emails that often have nothing to do with the resolution. Moreover, there will frequently be multiple responses.
 
@@ -32,7 +32,7 @@ Shared file systems are also reference tools.   e.g. you can upload presentation
 Wikis are IMHO the quintessential lightweight reference tools.  Both for community oriented discussions, and also for projects.     They are lightweight, you can edit them very quickly, much more quickly than you can edit a formal specification or document.   They can quickly be reorganized.   There are many examples of wikis that have been edited by many members in the community, ranging from the [original wiki](https://wiki.c2.com) to Wikipedia.  but you can also arrange them to have the editor/publisher model.
 
 
-##  mailing lists
+## mailing lists
 
 Mailing lists are probably the least common denominator. Pretty much everybody has access to email nowadays.
 (Although believe it or not there are some people who have web.access, but who do not have email.access.  Almost equivalently, there are some people who find that there is so much spam and other wastage on email that they no longer use it.)
