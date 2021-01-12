@@ -11,11 +11,11 @@ Each has their own pros and cons. Many projects use more than one.
 Here ([[Recording and Tracking Work In Progress: Issue Trackers, Mailing Lists, Wikis, etc]]
 I discuss them,  and espouse my personal [[BKMs]].
 
-**  table of contents
+==  table of contents ==
 
 __TOC__
 
-** discussion versus tracking (issues and resolution) versus reference
+== discussion versus tracking (issues and resolution) versus reference ==
 
 *Discussion*:  participants in a project discuss aspects of the project.  e.g. in meetings, email,  use groups, website for -  and also in tools that are not necessarily the best such discussions.  It is great to archive  discussions, e.g. to automatically save email in a web.accessible place.   but such archives aren't good for everything. Discussions are great. However, discussions meander and fork.   witness how often subject lines do not correspond to the contents of the message.   In a mailing list  it is often hard to  figure out what the final resolution of an issue is.   Even if you have a convention like sending out email  with the title "RESOLVED: ...",  frequently  there will be responses to such  emails that often have nothing to do with the resolution. Moreover, there will frequently be multiple responses.
 
@@ -34,7 +34,7 @@ Shared file systems are also reference tools.   e.g. you can upload presentation
 Wikis are IMHO the quintessential lightweight reference tools.  Both for community oriented discussions, and also for projects.     They are lightweight, you can edit them very quickly, much more quickly than you can edit a formal specification or document.   They can quickly be reorganized.   There are many examples of wikis that have been edited by many members in the community, ranging from the [original wiki](https://wiki.c2.com) to Wikipedia.  but you can also arrange them to have the editor/publisher model.
 
 
-## mailing lists
+== mailing lists ==
 
 Mailing lists are probably the least common denominator. Pretty much everybody has access to email nowadays.
 (Although believe it or not there are some people who have web.access, but who do not have email.access.  Almost equivalently, there are some people who find that there is so much spam and other wastage on email that they no longer use it.)
@@ -53,7 +53,7 @@ Email archiving is great. but...   At the very least it should be possible to  l
 Email (archives) typically reflects a history. We  do not/should not go back and edit the email archives, or else the historical view is lost.    but the historical viewpoint is not the only viewpoint we want for project documentation
 
 
-** issue trackers
+== issue trackers ==
 
 Issue trackers like JIRA,  bugzilla,  and the GitHub  issue tracker,  do a better job than email of
 (a)  ensuring that things don't fall through the cracks
@@ -75,13 +75,13 @@ It is therefore important for issue trackers to be able point to the current res
 
 Similarly, although perhaps less important, it can be useful to be able to edit the original issue description.  often times we figure out more aspects of an issue. Often times an issue begins as a simple bug report, and then analysis figures out what the actual code problem is.
 
- Note: while it is important to be able to have the latest and greatest description of and resolution for an issue, it's also great to have the history. At the very least in a version control system. If not that, keep the sequential discussion.
+Note: while it is important to be able to have the latest and greatest description of and resolution for an issue, it's also great to have the history. At the very least in a version control system. If not that, keep the sequential discussion.
 
 Observe:   whereas email is nothing except a sequence of historical items, issue trackers  may have such a sequence in the discussion, but also  have summaries of the latest and greatest. The hopefully final or at least test so far resolution.    Nearly all issue trackers have status, such as complete. IMHO it is best if issue trackers also have latest and greatest  text descriptions, although not all do.
 
 Most issue tracking systems assign  issue numbers sequentially,  although perhaps in several domains, possibly even hierarchically nested.   issues can be given names, but those names  may not be unique;  and keeping them unique may lead to very clumsy names, so issue numbers are  frequently the most convenient human accessible tracking  identifier.
 
-**  wikis
+==  wikis ==
 
 Wikis are lightweight reference tools.   they are, or at least should be, easier to edit than formal documentation.  (Should be -  the term wiki is  inspired by  the Hawaiian term fast.   if it is not fast, it is not a wiki.)
 
@@ -99,9 +99,9 @@ Unfortunately, wikis can often degrade and meander in much the way that email ar
 
 IMHO everything needs  History tracking. I.e. version control.  Wikis like anything else.   but whereas email archives are primarily  organized from  a historical  viewpoint, wikis are not. Wikis should be primarily organized in a logical manner. Issue trackers are a bit of both.
 
-** Other
+== Other ==
 
-*** Newsgroups, Fora, versus Email
+=== Newsgroups, Web.Forums versus Email ===
 
 There are other  tools optimize for discussions, including
 * USENET newsgroups, 
@@ -124,7 +124,7 @@ Website forum make linking intrinsic:  you can't be viewing a forum page on a we
 
 All discussions for and meander.     witness how often email subjects do not correspond to the message contents. Newsgroups have the same problem.    UIUC Plato notes files tried to limit the damage of such divergence, by preventing  arbitrary branching. A particular primary post could only have one sequential list of replies -  and in some configurations a branch off that main branch.   But higher degrees of branching required creating a new post.    also,   Plato permitted subjects to be changed, and subtrees (for the limited branching)   to be extracted.   i.e. Plato allowed some post factor reorganization, although it did not permit editing of content once posted[*].
 
-*** Blogs and Comments
+=== Blogs and Comments ===
 
 Blogs are another mixture.  Blogs are typically maintained by  a single user or a small community.   however, most blog software has a sequential discussion strain of responses attached to a particular blog post.
 
