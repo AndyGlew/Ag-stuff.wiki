@@ -1,0 +1,78 @@
+There are many  different tools where you can discuss, record, and/or track work in progress. These include
+* issue trackers
+* mailing lists
+ and probably less common
+* wikis
+* fora such as website forums, newsgroups, notes files
+* shared file systems 
+* pull request documentation
+
+Each has their own pros and cons. Many projects use more than one.
+Here ([[Recording and Tracking Work In Progress: Issue Trackers, Mailing Lists, Wikis, etc]]
+I discuss them,  and espouse my personal [[BKMs]].
+
+##  table of contents
+
+__TOC__
+
+##   discussion versus tracking (issues and resolution) versus reference
+
+Discussion:  participants in a project discuss aspects of the project.  e.g. in meetings, email,  use groups, website for -  and also in tools that are not necessarily the best such discussions.  It is great to archive  discussions, e.g. to automatically save email in a web.accessible place.   but such archives aren't good for everything. Discussions are great. However, discussions meander and fork.   witness how often subject lines do not correspond to the contents of the message.   In a mailing list  it is often hard to  figure out what the final resolution of an issue is.   Even if you have a convention like sending out email  with the title "RESOLVED: ...",  frequently  there will be responses to such  emails that often have nothing to do with the resolution. Moreover, there will frequently be multiple responses.
+
+Projects often need  to track particular issues, and track  whether they have been resolved or not.  While you can start discussions about issues in  tools optimized for discussion, such as a mailing list, it is good to have a special purpose tool like an issue tracker  where you can see a list of all issues,  whether they have been resolved  or not, who is assigned to work on something, whether they had been deferred to the future, etc.
+
+Discussions (email,  newsgroups)  and Issues (JIRA, etc.)  need weak names.    most of us don't even think about email items as having names, although of course they need unique identifiers in the email software. Subject lines are great, but subject lines are far from unique.   Issue trackers typically assign  issue numbers sequentially, albeit possibly in certain groups or topics. Issues can have subject lines, but again they might not be unique. 
+
+But there is more to projects than just issues and resolutions.   There is also reference material.   There are FAQS ( Frequently Asked Questions).  There is rationale.  Long discussions in email or issue strings may be  summarized or boiled down.   Just like issues you want to find the final resolution, in such reference material you may want to find just a summary of the discussion, not the long history  of emails.
+
+Formal documentation and specifications  are  the ultimate references. Or at least they should be.   By this I include both drafts and actual published, ratified, accepted via various standardization group, documentation. However, formal documentation using techpubs tools such as LaTeX or AsciiDoc can be a real pain to maintain.   Often  a fairly expensive build process is necessary to create the reference from its component files.   Often the build process and/or techpubs tools require debugging.  I.e. overall formal documentation in things like LaTeX and AsciiDoc is often fairly heavyweight.    Even a single maintainer may not want to do it more than once a week or so, although it's great when you've got tools that automatically regenerate things like the PDF publication format from the LaTeX or AsciiDoc every time an edit is made.   Formal docs are usually best  managed with one or a few  editors per document, or at least per section or chapter.  multiple contributors may submit changes.
+
+Shared file systems are also reference tools.   e.g. you can upload presentations or  benchmark reports.    however, shared file systems quickly become a collection of randomly named objects. Their organization, their relationship, can be hard to observe.  Shared file systems typically want strong names:  each object needs a unique name.   People adopt naming conventions like embedding dates or usernames in the filenames, but these conventions change over time.   You can use directory structure to provide some organization, but  that can be hard to maintain.   symlinks, etc., can provide more flexibility, but they are also hard to maintain.
+
+Wikis are IMHO the quintessential lightweight reference tools.  Both for community oriented discussions, and also for projects.     They are lightweight, you can edit them very quickly, much more quickly than you can edit a formal specification or document.   They can quickly be reorganized.   There are many examples of wikis that have been edited by many members in the community, ranging from the [original wiki](https://wiki.c2.com) to Wikipedia.  but you can also arrange them to have the editor/publisher model.
+
+
+##  mailing lists
+
+Mailing lists are probably the least common denominator. Pretty much everybody has access to email nowadays.
+(Although believe it or not there are some people who have web.access, but who do not have email.access.  Almost equivalently, there are some people who find that there is so much spam and other wastage on email that they no longer use it.)
+
+Let's assume that all email is archived,  and can be searched.  let us further assume that the email archives are append only,  for the most part not edited or subject to deletion.
+
+The problem with mailing lists is that they were real pain to search.  It is often hard  to figure out what the final resolution of something is.
+Sure, there are search commands.  idiosyncratic search suboptimal, but many sites  have generic search, like  site-specific Google.
+
+Searching is made more painful by the habit of quoting an entire discussion.  Often this results in multiple hits for the same item, requiring mental effort to disambiguate.  At the very least your search engine  should be able to ignore such quotes if the  content  appears earlier in the email thread that your search result has popped up -  but not to ignore them in other cases.
+
+Email discussions meander (as do nearly all discussions).   witness how often  subject lines do not correspond to what is being discussed.
+
+Email archiving is great. but...   At the very least it should be possible to  link to an email in the archive  from (a)  other emails, (b)  issue trackers, and (c)  references such as wikis.    One of the problems with separating email  from email archives is that often you do not know what  such a link is available at the time you read your email. You have to go from your email reader to the archive software to discover what link is. That extra step is friction, and makes it harder to use links. This is one of the reasons why people have a habit of quoting the entire email they are referring to.
+
+Email (archives) typically reflects a history. We  do not/should not go back and edit the email archives, or else the historical view is lost.    but the historical viewpoint is not the only viewpoint we want for project documentation
+
+
+## issue trackers
+
+Issue trackers like JIRA,  bugzilla,  and the GitHub  issue tracker,  do a better job than email of
+(a)  ensuring that things don't fall through the cracks
+(b)  summarizing final decisions, etc.
+
+Issue trackers nearly always a part of the database or at least searchable, so you can find out what  bugs are high-priority, low priority, what has been fixed and what has not been fixed, etc.
+
+Issue trackers nearly always have discussions  or threads, items posted or otherwise attached to an issue. These are really discussions, almost like email.   and, unfortunately, like any email system they often meander, become voluminous, and so on.
+
+Some issue trackers are append only. E.g. you cannot modify the issue description after you've posted it. And you can only post new things, append them to the end of the  issues sequential discussion list. This is suboptimal.
+
+One of the most important things at issue trackers need to do is that they need to make it possible to find out not just that an issue has been resolved, but what that resolution is.    Adding it to the end of the discussion list might seem to be the answer, but only if the issue is immediately closed.   Often times the discussion continues, especially if there are bugs in  what you hitherto thought was the final resolution.   But also if there is a partial resolution -  an issue has three  subcomponents, and only one is resolved.
+
+It is therefore important for issue trackers to be able point to the current resolution  or plan of record.   this can be done in many ways
+
+*  e.g.  if you have append only items, you might still have a pointer or link to the current resolution item(s)
+*  there might be a special item in which the current resolution(s)  are described
+*  if you don't have any special support for resolutions, it might be possible to edit the original issue discussion and add the final resolution there (and  to edit it further if that final resolution turns out not to be the final resolution)
+
+Similarly, although perhaps less important, it can be useful to be able to edit the original issue description.  often times we figure out more aspects of an issue. Often times an issue begins as a simple bug report, and then analysis figures out what the actual code problem is.
+
+ Note: while it is important to be able to have the latest and greatest description of and resolution for an issue, it's also great to have the history. At the very least in a version control system. If not that, keep the sequential discussion.
+
+ Observe:   whereas email is nothing except a sequence of historical items, issue trackers  may have such a sequence in the discussion, but also  have summaries of the latest and greatest. The hopefully final or at least test so far resolution.    Nearly all issue trackers have status, such as complete. IMHO it is best if issue trackers also have latest and greatest  text descriptions, although not all do.
