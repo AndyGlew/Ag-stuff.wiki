@@ -11,7 +11,7 @@ Each has their own pros and cons. Many projects use more than one.
 Here ([[Recording and Tracking Work In Progress: Issue Trackers, Mailing Lists, Wikis, etc]]
 I discuss them,  and espouse my personal [[BKMs]].
 
-==  table of contents ==
+==  Table of Contents ==
 
 __TOC__
 
@@ -128,10 +128,54 @@ All discussions for and meander.     witness how often email subjects do not cor
 
 Blogs are another mixture.  Blogs are typically maintained by  a single user or a small community.   however, most blog software has a sequential discussion strain of responses attached to a particular blog post.
 
+== Using More Than One ==
 
+Any given project may use more than one such technology at the same time.
+E.g. projects will typically have mailing lists, and also issue trackers.
+Similarly,  projects may also wikis and shared file systems and...
+Often times more than one wiki;  more than one email distribution system.
 
+Since all of these technologies have overlapping capabilities
+*  e.g. discussions may be done both on email lists and in an issue tracker
+*  plans of record may be  recorded in an issue tracker (best)  but also in a wiki
+**  and worst-case  in email and nowhere else
 
+It can be very easy to get lost.   Somebody may look for  a historical discussion of an issue in an issue tracker when it is in fact in a mailing list.
 
+Each such tool has their own search facilities (we may hope)  but often these serve facilities are not integrated.
 
+But it is not just a question of searching.   Users also need to browse,  when they do not  know what they should be searching for.
 
+Perhaps the best thing to do  is to create an integrated search facility.   e.g. make them all accessible to Google, ideally so that a single search qualification like site:riscv.org  will find all of the email archives and issue trackers and so on.   Failing a single site ( which riscv.org has definitely not done),   good least document what multiple sites need to be searched
+   SEARCH-TERM (site:riscv.org or site:github.com/riscv or site:lists.riscv.org or ... organization Google  or other cloud file system... ).  
+It should be possible to create a web front end doing that.
 
+But of course, people prefer to be able to use tools they already know, not just  the site-specific tool you've already created.    especially if you're organization/site/project specific tool is not as capable as the tools people already know, e.g. if it does not admit all Google or being or DuckDuckGo advanced search syntax.
+
+Failing integrated search  a useful step is to forward  things like updates to the issue tracker or wiki to the mailing list, which is itself archived.  At least then everything ends up archived in the same place.
+
+However, users often do not want to see every change to an issue tracker. They may wish to only see particular issues.   Issue trackers typically have subscription systems, but people have to go and manually set them up.
+
+One approach to combining the benefits of automatically forwarding changes to issues and other material to a mailing list  is to create an archive only version of the mailing list.   a version that does not forward everybody, but which saves it.
+
+Stepping back, we can see that the problem is that searching and archiving are actually orthogonal to the email/issue/wiki/what ever technology. We certainly want unified searching and browsing, although frequently do not have that. Unified archiving, archiving in the same place or it least in a related  or adjacent place, is the next best thing.    Forwarding to an email list accomplishes this because email is in many ways the least common denominator.
+
+###  Unified linking ###
+
+Above we have discussed unified searching, browsing, and  archiving.
+
+And aspect that is often neglected is  linking.
+
+It should be possible to easily and permanently link between all of the different technologies: email/issue/wiki,  discussion/tracking/reference.
+
+Easily:   e.g. it should be obvious what a link is, ideally in an email header
+
+Permanently:  permalinks, need I say more.   Note that permit links nearly always require a unique numeric or hash identifier, possibly in addition to a human readable name.     If a link uses only human readable name, ideally history can map it to a permalink identifier.
+
+Discoverability is a third aspect,  often neglected.  a linking system that uses only numeric  identifiers (like Google drive)  makes it hard, tactically impossible, to find similar documents.  Hierarchy helps:  if either  the URL or pathname indicates a parent directory or folder or category that you can link to, or if the object itself  contains a link to similar categories.
+
+Linking, Discoverability and browse ability are very much related.
+
+Linking means that you can establish a link, although the link may not be human readable.
+
+Discoverability and browse ability mean that you can find adjacent information in a human friendly manner.
