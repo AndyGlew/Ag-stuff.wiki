@@ -4,6 +4,23 @@ Moved from https://github.com/AndyGlew/Ri5-stuff/wiki/Home---Ri5-stuff---=:--And
 
 See [[AndyGlew locations on GitHub]]
 
+## [[Recording and Tracking Work In Progress: Issue Trackers, Mailing Lists, Wikis, etc]]
+
+There are many  different tools where you can discuss, record, and/or track work in progress. These include
+* issue trackers
+* mailing lists
+ and probably less common
+* wikis
+* fora such as website forums, newsgroups, notes files
+* shared file systems 
+* pull request documentation
+
+Each has their own pros and cons. Many projects use more than one.
+In [Recording and Tracking Work In Progress: Issue Trackers, Mailing Lists, Wikis, etc]]
+I discuss them,  and espouse my personal [[BKMs]].
+
+
+
 ## [[AsciiDoc love hate]]
 AsciiDoc is supposedly the RISC-V standard documentation forward going forward.
 Too bad.
