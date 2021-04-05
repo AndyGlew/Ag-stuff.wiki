@@ -4,6 +4,12 @@ Moved from https://github.com/AndyGlew/Ri5-stuff/wiki/Home---Ri5-stuff---=:--And
 
 See [[AndyGlew locations on GitHub]]
 
+## [[Wishlist and Bitchlist for Documentation and Markup Tools]]
+
+I don't really care what documentation tool or markup language I am using. LaTeX, Word, LibreOffice, various Wiki  markup languages like twiki or MediaWiki,  Markdown, AsciiDoc,  emacs Org mode...  whatever.
+
+Well, actually I do care, but none of them  have the features that I want.  At least, no single one of them has all of the features that I want , and for the most part many of them don't have any the features that I consider most important.  Hence this [[Wishlist and Bitchlist]].
+
 ## [[Recording and Tracking Work In Progress: Issue Trackers, Mailing Lists, Wikis, etc]]
 
 There are many  different tools where you can discuss, record, and/or track work in progress. These include
