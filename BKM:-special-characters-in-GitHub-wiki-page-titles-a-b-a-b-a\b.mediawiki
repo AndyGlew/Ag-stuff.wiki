@@ -36,7 +36,7 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 !colspan="99"|
 |- 
 | / ||  REVERSE SOLIDUS || U+005C || tbd 
-|  traditional ASCII backslash \ -  <br/> NOT converted to space in GitHub wiki page titles <br/> Surprised? I was!
+|  traditional ASCII backslash \ <br/> NOT converted to space in GitHub wiki page titles <br/> Surprised? I was!
 |}
 
 
