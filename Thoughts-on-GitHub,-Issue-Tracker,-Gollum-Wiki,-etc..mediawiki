@@ -7,7 +7,7 @@
 
 ... I thought that speech recognition wasn't working, but it seems that something in the speech recognition system had stopped.
 
-As I start using the GitHub wiki I'm impelled to make many complaints, marked as "GitHub wiki bitch"and similar such.
+As I start using the GitHub wiki I'm impelled to make many complaints, marked as "GitHub wiki bitch" and similar such.
 
 ### Q: is there a page tree display in the GitHub wiki?
 
@@ -63,7 +63,7 @@ IIRC you can copy/paste into the GitHub wiki. Why not into the issue tracker?
 I'd like to be able to create issues off-line just like I can edit the wiki and source code.
 
 
-# Attaching Diagrams and Other Files on the Github 
+== Attaching Diagrams and Other Files on Github ==
 
 I think diagrams are really, Really, REALLY important for computer architecture.
 
@@ -80,6 +80,10 @@ Here's a first attempt at linking to shared LucidChart diagram:
   * note: needs prettification
     * [[Glew wish for links with both numeric ID and human readable name]]
 
+==  [[BKM: special characters like hyphens in GitHub wiki page titles]] ==
 
+See https://github.com/gollum/gollum/issues/764 "Dashes in wiki page titles are silently replaced with spaces #764".
+
+As is common with many web tools GitHub pseudo-Gollum wiki pages have [[URL-encoded or Percent-encoded|https://en.wikipedia.org/wiki/Percent-encoding]]
 
 
