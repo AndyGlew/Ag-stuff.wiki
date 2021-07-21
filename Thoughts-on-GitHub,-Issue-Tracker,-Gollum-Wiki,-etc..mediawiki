@@ -82,8 +82,4 @@ Here's a first attempt at linking to shared LucidChart diagram:
 
 ==  [[BKM: special characters like hyphens in GitHub wiki page titles]] ==
 
-See https://github.com/gollum/gollum/issues/764 "Dashes in wiki page titles are silently replaced with spaces #764".
-
-As is common with many web tools GitHub pseudo-Gollum wiki pages have [[URL-encoded or Percent-encoded|https://en.wikipedia.org/wiki/Percent-encoding]]
-
 
