@@ -1,4 +1,4 @@
-==  [[BKM: special characters like hyphens ‑ in GitHub wiki page titles a-b a/b a\b]] ==
+==  [[BKM: special characters like hyphens ‑ in GitHub wiki page titles a‐b a⁄b a\b]] ==
 
 === Hyphens or Dashes in GitHub Wiki Page Titles ===
 
@@ -35,9 +35,8 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 |-
 !colspan="99"|
 |- 
-| / ||  REVERSE SOLIDUS || U+005C || tbd ||  traditional ASCII backslash \ -  converted to space in GitHub wiki page titles
-|- 
-|  ?? || ?? || U+?? || ?? || tbd: I know of no look-alike for Backslash\REVERSE SOLIDUS
+| / ||  REVERSE SOLIDUS || U+005C || tbd 
+|  traditional ASCII backslash \ -  <br/> NOT converted to space in GitHub wiki page titles <br/> Surprised? I was!
 |}
 
 
