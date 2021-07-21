@@ -1,4 +1,6 @@
-==  [[BKM: special characters like hyphens in GitHub wiki page titles]] ==
+==  [[BKM: special characters like hyphens ‑ in GitHub wiki page titles a/b]] ==
+
+=== Hyphens or Dashes in GitHub Wiki Page Titles ===
 
 See https://github.com/gollum/gollum/issues/764 "Dashes in wiki page titles are silently replaced with spaces #764".
 
@@ -22,6 +24,7 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 | ‑  || NON-BREAKING-HYPHEN || U+2011 || tbd || Looks like -  in page titles,  but survives URL encoding
 |}
 |}
+
 
 
 ‐
