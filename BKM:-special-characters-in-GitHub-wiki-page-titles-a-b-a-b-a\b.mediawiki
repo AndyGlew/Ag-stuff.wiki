@@ -1,5 +1,6 @@
 ==  [[BKM: special characters like hyphens ‑ in GitHub wiki page titles a‐b a⁄b a\b]] ==
 
+
 === Hyphens or Dashes in GitHub Wiki Page Titles ===
 
 See https://github.com/gollum/gollum/issues/764 "Dashes in wiki page titles are silently replaced with spaces #764".
@@ -39,7 +40,42 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 |  traditional ASCII backslash \ <br/> NOT converted to space in GitHub wiki page titles <br/> Surprised? I was!
 |}
 
+=== Why I want this ===
 
+TBD: this section should probably be moved out of my Ag-stuff/wiki  and into my [[HFIM-BS|https://github.com/AndyGlew/HFIM-BS/wiki]] Human Friendly Information Management wiki, since it is generic.  Many wikis and other systems have this issue, not just the GitHub Gollum wiki.
+
+====  a wiki page should be able to display any notation ====
+
+IMHO wiki page titles should be  able to use, or at least appear to use, the natural notation or a topic.
+
+E.g. a-b  minus  for hyphen
+*  e.g. if you are talking about subtraction
+*  e.g. human notation for ranges  like pages 1-4
+
+E.g. a/b  slash or solidus
+*  e.g. if you are talking about  division
+* e.g. human notations like pro/con  or alternatives 1/2/3
+*  e.g. pathnames a/b/c/d/...
+
+E.g. a\b  backslash  
+*  e.g. if you are talking about mathematical set  exclusion
+*   e.g. integer division in some notations
+
+Heck,  it should be possible to talk about and  show unicode  symbols in  page titles.
+
+====  kluge breaks searching ====
+
+The  workaround described above  that uses  alternative Unicode characters that  look alike but which are permitted by the wiki page name processing and URL room tripping  is a kluge.  Although it looks good, it gets in the way of things like searching.
+
+====  URL encoding  round tripping ====
+
+It is unfortunately necessary to use URL encoding in wiki page names.
+
+I say "unfortunately" because it is sometimes convenient to be able to read the URL, or even to compose one by hand.  URL  percent-encoding makes this less readable. But as Tim Berners-Lee says,  URLs were never intended to be exposed to  human users.
+
+There are alternative schemes to encode arbitrary strings safely in URLs. E.g. some systems transform spaces into underscores,  but then have to transform underscores into percent notation so as not to lose them.
+
+Whatever ... :  IMHO whatever URL encoding scheme you use to make arbitrary strings safe for URLs should be [[round-trippable]].
 
 == See Also ==
 [[Wiki-page-like things should support unique ID +  human friendly name in URL]]
