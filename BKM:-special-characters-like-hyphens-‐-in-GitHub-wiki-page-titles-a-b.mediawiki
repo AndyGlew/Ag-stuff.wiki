@@ -22,12 +22,20 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 | ‐ ||HYPHEN||U+2010||&%8208;||Looks like -  in page titles,  but survives URL encoding
 |- 
 | ‑  || NON-BREAKING-HYPHEN || U+2011 || tbd || Looks like -  in page titles,  but survives URL encoding
+|-
+|- 
+| / ||  SOLIDUS || U+002F || tbd ||  traditional ASCII slash / -  converted to space in GitHub wiki page titles
+|- 
+| ⁄ || FRACTION SLASH ||  U+ 2044 ||  tbd ||  looks a lot like /  in page titles, but survives URL encoding
+|- 
+| ∕ || DIVISION SLASH ||  U+2215 ||  tbd || looks a lot like /  in page titles, but survives URL encoding 
+|- 
+| / ||  REVERSE SOLIDUS || U+005C || tbd ||  traditional ASCII backslash \ -  converted to space in GitHub wiki page titles
+|- 
+|  || ?? || U+?? || ?? || tbd: I know of no look-alike for Backslash\REVERSE SOLIDUS
 |}
-|}
 
 
-
-‐
 
 == See Also ==
 [[Wiki-page-like things should support unique ID +  human friendly name in URL]]
