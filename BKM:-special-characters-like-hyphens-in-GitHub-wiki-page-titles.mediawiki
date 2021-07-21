@@ -15,15 +15,7 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 {|
 |printed||name||hex||html||comments
 |-
-| - ||HYPHEN||U+2010||&%8208;||Looks like -  in page titles,  but survives URL encoding
-|}
-
-{|
-|Orange||Apple||more
-|-
-|Bread||Pie||more
-|-
-|Butter||Ice<br/>cream||and<br/>more
+| ‐ ||HYPHEN||U+2010||&%8208;||Looks like -  in page titles,  but survives URL encoding
 |}
 
 
