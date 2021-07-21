@@ -15,7 +15,7 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 {|
 |printed||name||hex||html||comments
 |-
-|- - ||HYPHEN||U+2010||&%8208;||Looks like -  in page titles,  but survives URL encoding
+| - ||HYPHEN||U+2010||&%8208;||Looks like -  in page titles,  but survives URL encoding
 |}
 
 {|
