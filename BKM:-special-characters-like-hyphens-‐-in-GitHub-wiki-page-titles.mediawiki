@@ -15,10 +15,11 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 {|
 |printed||name||hex||html||comments
 |-
+| - || HYPHEN-MINUS || U+002D || &#45 ||  traditional ASCII  hyphen -  converted to space in GitHub wiki  page titles
+|-
 | ‐ ||HYPHEN||U+2010||&%8208;||Looks like -  in page titles,  but survives URL encoding
 |- 
-| - || HYPHEN-MINUS || U+002D || &#45 ||  traditional ASCII  hyphen -  converted to space in GitHub wiki  page titles
-|-    ||  NON-BREAKING-HYPHEN || U+2011 || || Looks like -  in page titles,  but survives URL encoding
+| ‑  || NON-BREAKING-HYPHEN || U+2011 || tbd || Looks like -  in page titles,  but survives URL encoding
 |}
 |}
 
