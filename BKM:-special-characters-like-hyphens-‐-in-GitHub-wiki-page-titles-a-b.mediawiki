@@ -17,7 +17,7 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 {|
 ! |printed||name||hex||html||comments
 |-
-!colspan="6"|
+!colspan="99"|
 |-
 | - || HYPHEN-MINUS || U+002D || &#45 ||  traditional ASCII  hyphen -  converted to space in GitHub wiki  page titles
 |- style="border:1px solid #BBB":
