@@ -1,4 +1,4 @@
-==  [[BKM: special characters like hyphens ‑ in GitHub wiki page titles a‐b a⁄b a\b]] ==
+==  [[BKM: special characters in GitHub wiki page titles like A‐B A⁄B A\B]] ==
 
 
 === Hyphens or Dashes in GitHub Wiki Page Titles ===
