@@ -15,7 +15,7 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 (I (Ag) have a speech command "unicode <character-name>",  although I have not yet implemented all of the character names, since many of the unique character names are difficult to pronounce, and it only works in Microsoft office apps so far.)
 
 {|
-|printed||name||hex||html||comments
+!printed||name||hex||html||comments
 |-
 | - || HYPHEN-MINUS || U+002D || &#45 ||  traditional ASCII  hyphen -  converted to space in GitHub wiki  page titles
 |- style="border:1px solid #BBB":
