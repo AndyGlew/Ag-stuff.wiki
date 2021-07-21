@@ -37,7 +37,7 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 |- 
 | / ||  REVERSE SOLIDUS || U+005C || tbd ||  traditional ASCII backslash \ -  converted to space in GitHub wiki page titles
 |- 
-|  || ?? || U+?? || ?? || tbd: I know of no look-alike for Backslash\REVERSE SOLIDUS
+|  ?? || ?? || U+?? || ?? || tbd: I know of no look-alike for Backslash\REVERSE SOLIDUS
 |}
 
 
