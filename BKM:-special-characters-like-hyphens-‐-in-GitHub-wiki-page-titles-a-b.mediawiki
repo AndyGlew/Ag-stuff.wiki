@@ -20,12 +20,12 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 !colspan="99"|
 |-
 | - || HYPHEN-MINUS || U+002D || &#45 ||  traditional ASCII  hyphen -  converted to space in GitHub wiki  page titles
-|- style="border:1px solid #BBB":
+!style="border:1px solid #BBB"|-
 | ‐ ||HYPHEN||U+2010||&%8208;||Looks like -  in page titles,  but survives URL encoding
 |- 
 | ‑  || NON-BREAKING-HYPHEN || U+2011 || tbd || Looks like -  in page titles,  but survives URL encoding
 |-
-| 
+!colspan="99"| 
 |- 
 | / ||  SOLIDUS || U+002F || tbd ||  traditional ASCII slash / -  converted to space in GitHub wiki page titles
 |- 
@@ -33,7 +33,7 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 |- 
 | ∕ || DIVISION SLASH ||  U+2215 ||  tbd || looks a lot like /  in page titles, but survives URL encoding 
 |-
-|
+!colspan="99"|
 |- 
 | / ||  REVERSE SOLIDUS || U+005C || tbd ||  traditional ASCII backslash \ -  converted to space in GitHub wiki page titles
 |- 
