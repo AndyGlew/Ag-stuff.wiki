@@ -20,7 +20,7 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 !colspan="99"|
 |-
 | - || HYPHEN-MINUS || U+002D || &#45 ||  traditional ASCII  hyphen -  converted to space in GitHub wiki  page titles
-!style="border:1px solid #BBB"|-
+|-
 | ‐ ||HYPHEN||U+2010||&%8208;||Looks like -  in page titles,  but survives URL encoding
 |- 
 | ‑  || NON-BREAKING-HYPHEN || U+2011 || tbd || Looks like -  in page titles,  but survives URL encoding
