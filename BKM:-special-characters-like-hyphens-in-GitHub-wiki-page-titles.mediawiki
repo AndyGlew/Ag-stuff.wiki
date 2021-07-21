@@ -12,10 +12,18 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 
 (I (Ag) have a speech command "unicode <character-name>",  although I have not yet implemented all of the character names, since many of the unique character names are difficult to pronounce, and it only works in Microsoft office apps so far.)
 
-{|printed||name||hex||html||comment
+{|
+|printed||name||hex||html||comments
 |-
 |}
 
+{|
+|Orange||Apple||more
+|-
+|Bread||Pie||more
+|-
+|Butter||Ice<br/>cream||and<br/>more
+|}
 
 
 ‐
