@@ -23,6 +23,7 @@ Unfortunately you can't put such  numeric codes in the human writable page title
 |- 
 | ‑  || NON-BREAKING-HYPHEN || U+2011 || tbd || Looks like -  in page titles,  but survives URL encoding
 |-
+| 
 |- 
 | / ||  SOLIDUS || U+002F || tbd ||  traditional ASCII slash / -  converted to space in GitHub wiki page titles
 |- 
