@@ -27,6 +27,15 @@ GitHub Wiki bitch:
 * I guess I've been spoiled by Confluence
 * but at least I'll have this when I returned to editing these things in Emacs
 
+### No redirects  in GitHub wikis?  not even in MediaWiki? 
+
+[[MediaWiki redirects|https://www.mediawiki.org/wiki/Help:Redirects]]  are similar to symlinks.  
+They are apparently not supported on the GitHub wiki.
+
+Probably not needed for the GitHub wiki's main markup language, Markdown, but it is a pity that they are not provided for the MediaWiki  Markdown that is also supported by the GitHub wiki.
+
+As I have said many times, the ability to have something appear under multiple names is really important.
+
 ### Q GitHub Issue Tracker: want 2nd line quick summary, below title
 
 E.g. in https://github.com/AndyGlew/Ri5-stuff/issues/2
