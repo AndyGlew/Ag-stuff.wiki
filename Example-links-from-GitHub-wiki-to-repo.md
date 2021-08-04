@@ -63,6 +63,8 @@ but AFAICT it is GitHub convention to form a URL for an item within the repo fro
 Q: can GitHub URL be formed in other ways, eg with something other than "blob/branchname" ?
 
 The code repo has URL syntax to indicate different branches, and versions within a branch.
+* https://github.com/AndyGlew/Ag-stuff/blob/65b80406818c305bf0bfc3a10352105928b12028/README.md
+
 AFAIK the wiki URL has no such syntax.
 GitHub seems to believe that nobody will care to branch the wicked or access versions.
 
