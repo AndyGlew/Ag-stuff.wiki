@@ -1,0 +1,44 @@
+I frequently want to link a GitHub repo to its associated wiki, and vice versa
+
+[Link from wiki to itself .](.)
+
+[Link from wiki to itself ./Home](./Home)
+
+[Link from wiki to repo ../blob/master](../blob/master)
+
+[Link from wiki to repo ../blob/master/README.md](../blob/master/README.md)
+
+GitHub wiki URLs look like 
+* repo base URL
+* /wiki/
+* page name - with weaker than usual transformations :-(
+
+GitHub repo URLs look like
+* repo base URL
+* /blob/master/ 
+* pathname within repo
+
+To get from wiki to repo,
+* ../ <-- to get to repo base URL, out of /wiki/
+* blob/master <-- or other repo branch
+* pathname
+
+To get from repo to wiki
+* ../../ <-- Get to repo base URL, out of /blob/master/
+* /wiki/ 
+* wiki page name
+
+"master" is the fairly standard Git name of the main branch.
+
+"blob" is a git concept
+
+but AFAICT it is GitHub convention to form a URL for an item within the repo from the concatenation of
+
+repo base URL
+"blob"
+branch name "master"
+and the item pathname relative to the base of the repo
+
+Q: can GitHub URL be formed in other ways, eg with something other than "blob/branchname" ?
+
+See page in the repo associated with this wiki: [Example Links from GitHub wiki to repo](../blob/master/Example-links-from-GitHub-repo-to-wiki.md)
