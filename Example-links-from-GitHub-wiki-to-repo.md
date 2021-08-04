@@ -18,11 +18,11 @@ The next stuff, linking from repo to wiki, will not work in this page within the
 
 
 `[Link from repo README.md to itself --> README.md](README.md)`
-* --> https://github.com/AndyGlew/Ag-stuff/blob/master/link,
-* i.e. blob/master is inserted between the repo URL base and the page
+* --> https://github.com/AndyGlew/Ag-stuff/blob/master/README.md,
+* i.e. /blob/master/ is inserted between the repo URL base and the page
 
 `[Link from repo to wiki: ../../wiki](../../wiki)`
-* ../.. to get out of blob/master to the repo URL base, then add /wiki
+* ../.. to get out of blob/master to the repo URL base, then add /wiki/
 
 
 ---
@@ -40,7 +40,7 @@ GitHub repo URLs look like
 
 To get from wiki to repo,
 * ../ <-- to get to repo base URL, out of /wiki/
-* blob/master <-- or other repo branch
+* /blob/master/ <-- or other repo branch
 * pathname
 
 To get from repo to wiki
@@ -55,12 +55,17 @@ To get from repo to wiki
 "blob" is a git concept
 
 but AFAICT it is GitHub convention to form a URL for an item within the repo from the concatenation of
-
-repo base URL
-"blob"
-branch name "master"
-and the item pathname relative to the base of the repo
+* repo base URL
+* "blob"
+* branch name "master"
+* and the item pathname relative to the base of the repo
 
 Q: can GitHub URL be formed in other ways, eg with something other than "blob/branchname" ?
+
+The code repo has URL syntax to indicate different branches, and versions within a branch.
+AFAIK the wiki URL has no such syntax.
+GitHub seems to believe that nobody will care to branch the wicked or access versions.
+
+---
 
 See page in the repo associated with this wiki: [Example Links from GitHub wiki to repo](../blob/master/Example-links-from-GitHub-repo-to-wiki.md)
