@@ -1,12 +1,16 @@
 I frequently want to link a GitHub repo to its associated wiki, and vice versa
 
-[Link from wiki to itself .](.)
+[Link from wiki to itself ""]()
 
-[Link from wiki to itself ./Home](./Home)
+[Link from wiki to itself "."](.)
 
-[Link from wiki to repo ../blob/master](../blob/master)
+[Link from wiki to itself "./Home"](./Home)
 
-[Link from wiki to repo ../blob/master/README.md](../blob/master/README.md)
+[Link from wiki to repo "../blob/master"](../blob/master)
+
+[Link from wiki to repo "../blob/master/README.md"](../blob/master/README.md)
+
+[Link from wiki to repo base URL ".."](..)
 
 GitHub wiki URLs look like 
 * repo base URL
