@@ -1,12 +1,19 @@
 I frequently want to link a GitHub repo to its associated wiki, and vice versa
 
+Links from wiki to wiki
 * [Link from wiki to itself "."](.)
     * dot "." refers to the current neighborhood
     * and defaults to the wiki Home page
 * [Link from wiki to itself "./Home"](./Home)
-* [Link from wiki to repo "../blob/master"](../blob/master)
+
+Links from wiki to repo
 * [Link from wiki to repo "../blob/master/README.md"](../blob/master/README.md)
+    * other item within the repo 
 * [Link from wiki to repo base URL ".."](..)
+    * typically shows repo README.md, as well as other repo stuff
+
+---
+
 
 GitHub wiki URLs look like 
 * repo base URL
