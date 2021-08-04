@@ -1,4 +1,6 @@
-I frequently want to link a GitHub repo to its associated wiki, and vice versa
+I frequently want to link a GitHub repo to its associated wiki, and vice versa.
+
+---
 
 Links from wiki to wiki
 * [Link from wiki to itself "."](.)
@@ -11,6 +13,17 @@ Links from wiki to repo
     * other item within the repo 
 * [Link from wiki to repo base URL ".."](..)
     * typically shows repo README.md, as well as other repo stuff
+
+The next stuff, linking from repo to wiki, will not work in this page within the wiki.
+
+
+`[Link from repo README.md to itself --> README.md](README.md)`
+* --> https://github.com/AndyGlew/Ag-stuff/blob/master/link,
+* i.e. blob/master is inserted between the repo URL base and the page
+
+`[Link from repo to wiki: ../../wiki](../../wiki)`
+* ../.. to get out of blob/master to the repo URL base, then add /wiki
+
 
 ---
 
@@ -34,6 +47,8 @@ To get from repo to wiki
 * ../../ <-- Get to repo base URL, out of /blob/master/
 * /wiki/ 
 * wiki page name
+
+---
 
 "master" is the fairly standard Git name of the main branch.
 
