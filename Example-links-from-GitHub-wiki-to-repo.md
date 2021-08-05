@@ -1,4 +1,9 @@
 I frequently want to link a GitHub repo to its associated wiki, and vice versa.
+* See page in the repo associated with this wiki: [Example Links from GitHub wiki to repo](../blob/master/Example-links-from-GitHub-repo-to-wiki.md)
+
+This is a Markdown wiki page.
+The GitHub wiki reports other formats.
+* See also [[Example MediaWiki links from GitHub wiki to repo]]
 
 ---
 
@@ -74,4 +79,3 @@ but AFAIK has no such syntax for branches within the git repository that tracks 
 
 ---
 
-See page in the repo associated with this wiki: [Example Links from GitHub wiki to repo](../blob/master/Example-links-from-GitHub-repo-to-wiki.md)
