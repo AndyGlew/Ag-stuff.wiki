@@ -9,5 +9,5 @@ to provide a relative link to an arbitrary item in the associated repo.
 
 [[../blob/main/README.md]]
 
-[../blob/main/README.md]
+http:../blob/main/README.md
 
