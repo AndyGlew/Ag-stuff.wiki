@@ -4,6 +4,12 @@ Moved from https://github.com/AndyGlew/Ri5-stuff/wiki/Home---Ri5-stuff---=:--And
 
 See [[AndyGlew locations on GitHub]]
 
+## [[Apple Watch is a LOUSY fitness tracker]]
+
+But I use it because it is an okay watch.
+
+Once again, can't get all the features I want in one product.
+
 ## [[Wishlist and Bitchlist for Documentation and Markup Tools]]
 
 I don't really care what documentation tool or markup language I am using. LaTeX, Word, LibreOffice, various Wiki  markup languages like twiki or MediaWiki,  Markdown, AsciiDoc,  emacs Org mode...  whatever.
