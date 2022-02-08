@@ -2,11 +2,11 @@ Ag-stuff wiki
 
 Moved from https://github.com/AndyGlew/Ri5-stuff/wiki/Home---Ri5-stuff---=:--AndyGlew
 
-See [[AndyGlew locations on GitHub]] in [HFIM-BS/wiki](https://github.com/AndyGlew/HFIM-BS/wiki)
+See [[AndyGlew locations on GitHub]] 
 
 ## Incoming ##
 
-2022-02-08: [GitHub-wiki-is-a-pain](https://github.com/AndyGlew/HFIM-BS/wiki/GitHub-wiki-is-a-pain)
+2022-02-08: [GitHub-wiki-is-a-pain](https://github.com/AndyGlew/HFIM-BS/wiki/GitHub-wiki-is-a-pain) in [HFIM-BS/wiki](https://github.com/AndyGlew/HFIM-BS/wiki)
 
 ## [[Apple Watch is a LOUSY fitness tracker]]
 
