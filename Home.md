@@ -4,6 +4,10 @@ Moved from https://github.com/AndyGlew/Ri5-stuff/wiki/Home---Ri5-stuff---=:--And
 
 See [[AndyGlew locations on GitHub]]
 
+## Incoming ##
+
+2022-02-08: [GitHub-wiki-is-a-pain](https://github.com/AndyGlew/HFIM-BS/wiki/GitHub-wiki-is-a-pain)
+
 ## [[Apple Watch is a LOUSY fitness tracker]]
 
 But I use it because it is an okay watch.
