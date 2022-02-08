@@ -2,7 +2,7 @@ Ag-stuff wiki
 
 Moved from https://github.com/AndyGlew/Ri5-stuff/wiki/Home---Ri5-stuff---=:--AndyGlew
 
-See [[AndyGlew locations on GitHub]]
+See [[AndyGlew locations on GitHub]] in [HFIM-BS/wiki](https://github.com/AndyGlew/HFIM-BS/wiki)
 
 ## Incoming ##
 
