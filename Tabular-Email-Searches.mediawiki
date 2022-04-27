@@ -1,11 +1,19 @@
 I like tables of email queries:
 
+Rows = Stuff like Inbox, inbox or deferred, drafts, various topics or people
+
+Columns = time categories like today, today and yesterday, within the last week, etc.
+
+I really wish that the entries in such a table could be counts of unread/total.
+
+I despair of email clients that will do this,  unless I write my own.
+In the meantime I will set up the array here.
 
 
 {| class="wikitable" style="margin:auto"
 |+ Caption text
 |-
-! Type !! Today !! +Yesterday !! -1w  !! -1m !! * 
+! Type !! Today !! +Yesterday !! -1w  !! -1m 
 |-
 | [https://mail.google.com/mail/u/0/?tab=rm&ogbl#search/in%3AInbox                 Inbox]
 | [https://mail.google.com/mail/u/0/?tab=rm&ogbl#search/in%3AInbox+newer_than%3A7d 1d]
@@ -13,5 +21,10 @@ I like tables of email queries:
 | [https://mail.google.com/mail/u/0/?tab=rm&ogbl#search/in%3AInbox+newer_than%3A7d 7d]
 | [https://mail.google.com/mail/u/0/?tab=rm&ogbl#search/in%3AInbox+newer_than%3A1m 1m]
 |-
+| [https://mail.google.com/mail/u/0/?tab=rm&ogbl#search/is%3AStarred                 Starred]
+| [https://mail.google.com/mail/u/0/?tab=rm&ogbl#search/is%3AStarred+newer_than%3A1d 1d]
+| [https://mail.google.com/mail/u/0/?tab=rm&ogbl#search/is%3AStarred+newer_than%3A2d 2d]
+| [https://mail.google.com/mail/u/0/?tab=rm&ogbl#search/is%3AStarred+newer_than%3A7d 7d]
+| [https://mail.google.com/mail/u/0/?tab=rm&ogbl#search/is%3AStarred+newer_than%3A1m 1m]
 |}
 
