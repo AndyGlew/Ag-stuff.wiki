@@ -13,7 +13,7 @@ In the meantime I will set up the array here.
 {| class="wikitable" style="margin:auto"
 |+ Caption text
 |-
-! Type !! Today !! +Yesterday !! -1w  !! -1m 
+! Type !! Today !! -2d !! -7d  !! -1m 
 |-
 | [https://mail.google.com/mail/u/0/?tab=rm&ogbl#search/in%3AInbox                 Inbox]
 | [https://mail.google.com/mail/u/0/?tab=rm&ogbl#search/in%3AInbox+newer_than%3A7d 1d]
