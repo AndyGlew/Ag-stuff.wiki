@@ -1,6 +1,7 @@
 This was created by a link `[[Test path1/path2 in GitHub wiki]]` --> [[Test path1/path2 in GitHub wiki]]
 
 Rendered as 
+
 ![image](https://github.com/AndyGlew/Ag-stuff/assets/10249637/9448ff7d-67c9-450e-995a-ba5064e4e7b3)
 
 URL looks like: Test-path1-path2-in-GitHub-wiki
