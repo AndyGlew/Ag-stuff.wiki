@@ -6,4 +6,8 @@ Various tests
 
 [[Test path1/path2 in GitHub wiki]]
 
+[[Test AsciiDoc]]
+
+
+
 
