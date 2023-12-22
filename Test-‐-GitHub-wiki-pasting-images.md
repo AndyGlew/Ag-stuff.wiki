@@ -12,3 +12,9 @@ The image lives in an assets path, not actually part of the wiki.
 In these regards I think essentially the same as GitLab.
 
 I.e,. both GitLab and GitHub are taking the first baby steps towards [[properly supporting wiki pages with images]].  But they are not there yet.
+
+---
+
+GitHub: https://github.com/AndyGlew/Ag-stuff/wiki/Test-%E2%80%90-GitHub-wiki-pasting-images
+
+GitLab: TBD
