@@ -2,7 +2,7 @@ GitHub wiki now has image paste :-(
 
 ![image](https://github.com/AndyGlew/Ag-stuff/assets/10249637/39194265-591c-430f-bf4c-1aa601435939)
 
-I think pretty comparable to GitLab wiki.
+I think image paste support pretty comparable between GitHub and GitLab wikis.
 
 It still "pastes" the image as a separately uploaded file, 
 i.e. wiki page + u=image is not an atomic .
