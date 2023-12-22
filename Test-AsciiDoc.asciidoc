@@ -1,0 +1,21 @@
+This is an AsciiDoc file in the  GitHub wiki. 
+
+Q: Does it accept  double square bracket links `[[subdir/test-other-markup]]` -> [[subdir/test-other-markup]] ?
+
+A: It seems NOT to accept double square bracket links
+
+How about AsciiDoc's annoyingly verbose link syntax, with subdir/hierarchy
+link:test-other-markup[link:test-other-markup]
+
+link:test-other-markup
+
+https:test-other-markup
+
+
+* [[page that exists]]
+* [[page that does mot exist]]
+
+* https://example.org/page[A webpage]
+* link:../path/to/file.txt[A local file]
+* xref:document.adoc[A sibling document]
+* link:page-slug[Link title]
