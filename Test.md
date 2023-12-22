@@ -1,4 +1,3 @@
-
-[[Test - GitHub wiki pasting images]]
+Various tests
 
 [[Test ‐ GitHub wiki pasting images]]
