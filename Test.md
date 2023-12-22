@@ -5,3 +5,5 @@ Various tests
 [[Test - Wiki page names and links with special characters]]
 
 [[Test path1/path2 in GitHub wiki]]
+
+
