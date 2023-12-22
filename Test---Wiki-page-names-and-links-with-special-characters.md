@@ -12,6 +12,8 @@ Although they appear identical, cat -v or od -xc show that the second link is UT
 I.e. GitHub handles "-" hyphen in page names by
 * making it be the UTF-8 character "HYPHEN"
 
+| What | Value |
+|---|---|
 | Character name | HYPHEN |
 | Hex code point | 2010 |
 | Decimal code point | 8208 |
