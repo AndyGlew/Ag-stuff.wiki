@@ -13,6 +13,7 @@ It still "pastes" the image as a separately uploaded file,
 i.e. wiki page + u=image is not an atomic .
 
 The image lives in an assets path, not actually part of the wiki.
+* [[Q: are images GC-ed in GitLab and GitHub wikis?]]
 
 In these regards I think essentially the same as GitLab.
 
