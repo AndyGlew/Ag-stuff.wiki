@@ -9,7 +9,7 @@ If properly git-ed, not exactly relevant - since even if image is updated, old p
 
 But since git usage models now rewrite history all over the place, what if all old page versions are removed?  Will the now orphaned images be GC-ed?
 
-For that matter, [[Q: are images VC-ed in tghe GitLab and GitHub wikis?]]  
+For that matter, [[Q: are images VC-ed in the GitLab and GitHub wikis?]]  
 Or are they using the old bogus model, where images do not need to be VC-ed? I hope not, that would be stupid. So 20th century.
 
 --
