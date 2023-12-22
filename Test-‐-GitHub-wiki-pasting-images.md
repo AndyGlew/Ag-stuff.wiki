@@ -17,4 +17,9 @@ I.e,. both GitLab and GitHub are taking the first baby steps towards [[properly 
 
 GitHub: https://github.com/AndyGlew/Ag-stuff/wiki/Test-%E2%80%90-GitHub-wiki-pasting-images
 
-GitLab: TBD
+---
+
+GitLab: https://gitlab.com/andyglew1/Test/-/wikis/Test-GitLab-wiki-pasting-images
+
+GitHub: https://github.com/AndyGlew/Ag-stuff/wiki/Test-%E2%80%90-GitHub-wiki-pasting-images
+
