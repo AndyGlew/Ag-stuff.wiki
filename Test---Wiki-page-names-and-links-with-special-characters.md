@@ -10,7 +10,9 @@ The second does.
 Although they appear identical, cat -v or od -xc show that the second link is UTF-8.
 
 I.e. GitHub handles "-" hyphen in page names by
-* making it be the UTF-8 character "HYPHEN"
+* in links: making it be the UTF-8 character "HYPHEN"
+* in URLs: -hyphens are preserved, but spaces are mapped to hyphens, so the URL does not roundtrip with the link "slug"
+** Test---Wiki-page-names-and-links-with-special-characters
 
 | What | Value |
 |---|---|
