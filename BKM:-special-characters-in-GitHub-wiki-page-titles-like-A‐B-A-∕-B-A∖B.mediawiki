@@ -1,4 +1,4 @@
-==  [[BKM: special characters in GitHub wiki page titles like A‐B A∕B A∖B]] ==
+==  [[BKM: special characters in GitHub wiki page titles like A‐B A ∕ B A∖B]] ==
 
 2024-01-01: OK: Changed page name
 * from ordinary ASCII "special characters in GitHub wiki page titles like A‐B A/B A\B"
@@ -6,6 +6,9 @@
 ** i.e. with unicode look like characters for ASCII / and \
 *** ascii slash/ = unicode division slash∕ {U+2215} 
 *** ascii backslash\ -->  unicode set minus {U+2215}
+** Worked OK, except for inter-character spacing 
+![image](https://github.com/AndyGlew/Ag-stuff/assets/10249637/1f07aa4f-e985-499d-b9e6-9c9b57585d0d)
+**
 
 === Hyphens or Dashes in GitHub Wiki Page Titles ===
 
