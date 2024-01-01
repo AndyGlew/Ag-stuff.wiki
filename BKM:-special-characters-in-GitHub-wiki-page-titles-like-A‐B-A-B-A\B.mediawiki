@@ -1,9 +1,10 @@
 ==  [[BKM: special characters in GitHub wiki page titles like A‐B A⁄B A\B]] ==
 
-2024-01-01: Changed page name from
+2024-01-01: FAIL: Attempted to changed page name from
 * from Ordinary ASCII "special characters in GitHub wiki page titles like A‐B A/B A\B"
 * to  "BKM: special characters in GitHub wiki page titles like A‐B A∕B A∖B"
 ** i.e. with unicode look like characters for ASCII / and \
+* but failed: link contained unicode,  but the URL page slug looked like "...-like-A‐B-A∕B-A%5CB" or %5C or... and the link  was not made, i.e. appeared to be a broken red link.
 
 === Hyphens or Dashes in GitHub Wiki Page Titles ===
 
