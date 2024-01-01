@@ -4,7 +4,7 @@ Moved from https://github.com/AndyGlew/Ri5-stuff/wiki/Home---Ri5-stuff---=:--And
 
 See [[AndyGlew locations on GitHub]] 
 
-[[Missing Link]]
+[[adoc]]
 
 ## Incoming ##
 
