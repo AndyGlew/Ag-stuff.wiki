@@ -1,4 +1,4 @@
-==  [[BKM: special characters in GitHub wiki page titles like A‐B A/B A\B]] ==
+==  [[BKM: special characters in GitHub wiki page titles like A‐B A⁄B A\B]] ==
 
 2024-01-01: FAIL: Attempted to changed page name from
 * from Ordinary ASCII "special characters in GitHub wiki page titles like A‐B A/B A\B"
