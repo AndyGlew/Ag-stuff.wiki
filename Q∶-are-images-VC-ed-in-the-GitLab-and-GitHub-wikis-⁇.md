@@ -1,0 +1,1 @@
+See [[Q∶ Is there a concept of version history for an image, in the GitLab and GitHub wikis ⁇]]
