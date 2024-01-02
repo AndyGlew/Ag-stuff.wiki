@@ -25,4 +25,4 @@ THis page
 | OK | [[gChrome address bar]] | KLUGE∶--unicode-look-alike--special-characters-in-wiki-page-topic-names |
 | % | [[URL plug text]] | KLUGE%E2%88%B6--unicode-look-alike--special-characters-in-wiki-page-topic-names |
 | % | ... Pasted into emacs | KLUGE%E2%88%B6--unicode-look-alike--special-characters-in-wiki-page-topic-names |
-| []() % |  link pasted into GitHub | [](), i.e. [KLUGE∶ unicode look-alike special characters in wiki page-topic names](https://github.com/AndyGlew/Ag-stuff/wiki/KLUGE%E2%88%B6--unicode-look-alike--special-characters-in-wiki-page-topic-names) |
+| `[](%)` |  link pasted into GitHub | [](), i.e. [KLUGE∶ unicode look-alike special characters in wiki page-topic names](https://github.com/AndyGlew/Ag-stuff/wiki/KLUGE%E2%88%B6--unicode-look-alike--special-characters-in-wiki-page-topic-names) |
