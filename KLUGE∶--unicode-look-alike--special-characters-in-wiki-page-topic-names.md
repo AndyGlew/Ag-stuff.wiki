@@ -15,7 +15,11 @@ THis page
 
 | | What | It looks like |
 |---|---|---|
-| OK | Link | [[KLUGE∶ unicode look alike special characters in wiki page topic names]]  |
+| RT-FAIL | Link 
+| [[KLUGE∶ unicode look alike special characters in wiki page topic names]] 
+  F**k GH Markdown  converts -dashes to spaces :-( 
+  I will "fix" that elsewhere. But it sucks.
+|-
 | OK | Page title | KLUGE∶  unicode look alike  special characters in wiki page topic names |
 | OK | Page title edit box | KLUGE∶  unicode look alike  special characters in wiki page topic names |
 | OK | [[gChrome address bar]] | KLUGE∶--unicode-look-alike--special-characters-in-wiki-page-topic-names |
