@@ -5,8 +5,6 @@ One doesn't normally think of  the blank space character,  -hyphen, or _undersco
 
 The problems  start with the handling of  white space,  and how it interacts with the handling of -hyphens and  _underscores.
 
-[[TOC]]
-
 ## Implicit wiki links are the biggest problem but not the only problem
 
 Many of the problems described here relate to  implicit wiki links, like `[[descriptive text]]`  in Markdown or MediaWiki, where the  page slug of the URL is computed as a function of the descriptive text.
