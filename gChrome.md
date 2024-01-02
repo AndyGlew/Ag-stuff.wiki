@@ -1,0 +1,1 @@
+[[gChrome]] = Google Chrome web browser, when I need to abbreviate  it in discussions
