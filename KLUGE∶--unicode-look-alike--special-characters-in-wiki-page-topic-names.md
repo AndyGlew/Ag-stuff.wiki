@@ -15,7 +15,8 @@ This page
 
 | | What | It looks like |
 |---|---|---|
-| RT-FAIL | Link | F**k GH Markdown  converts -dashes to spaces :-( <br/> I will "fix" that elsewhere. But it sucks. | | | [[KLUGE∶ unicode look alike special characters in wiki page topic names]] <br/> 
+| RT-FAIL | Link | F**k GH Markdown  converts -dashes to spaces :-( <br/> I will "fix" that elsewhere. But it sucks. | | | [[KLUGE∶ unicode look alike special characters in wiki page topic names]] | 
+| | | Also, double spaces become --. [[Whitespace, dashes and underscores can be painful in implicit links]]
 | | | [[KLUGE∶  unicode look-alike  special characters in wiki page topic names]]
 |---|---|---|
 | OK | Page title | KLUGE∶  unicode look alike  special characters in wiki page topic names |
