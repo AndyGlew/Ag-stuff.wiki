@@ -1,7 +1,10 @@
 
-
-[[Q∶ are images GC ed in GitLab and GitHub wikis ⁇]]
-
-[[Q∶ are images VC-ed in the GitLab and GitHub wikis ⁇]]
-(https://github.com/AndyGlew/Ag-stuff/wiki/Q%E2%88%B6-are-images-VC-ed-in-the-GitLab-and-GitHub-wikis-%E2%81%87)
-https://github.com/AndyGlew/Ag-stuff/wiki/Q%E2%88%B6-are-images-VC-ed-in-the-GitLab-and-GitHub-wikis-%E2%81%87
+| What | It looks like |
+|---|---|
+| Link | [[Q∶ are images GC ed in GitLab and GitHub wikis ⁇]] |
+| Link Text | Q∶ are images GC ed in GitLab and GitHub wikis ⁇ | 
+|---|---|
+| Link | [[Q∶ are images VC-ed in the GitLab and GitHub wikis ⁇]] |
+| Link Text | |
+| GChrome address bar | KLUGE∶--unicode-look-alike--special-characters-in-wiki-page-topic-names |
+| URL plug text |Q%E2%88%B6-are-images-VC-ed-in-the-GitLab-and-GitHub-wikis-%E2%81%87 |
