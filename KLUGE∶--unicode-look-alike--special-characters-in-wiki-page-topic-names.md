@@ -3,8 +3,20 @@
 |---|---|
 | Link | [[Q∶ are images GC ed in GitLab and GitHub wikis ⁇]] |
 | Link Text | Q∶ are images GC ed in GitLab and GitHub wikis ⁇ | 
+
+| What | It looks like |
 |---|---|
 | Link | [[Q∶ are images VC-ed in the GitLab and GitHub wikis ⁇]] |
 | Link Text | |
-| GChrome address bar |  |
+| gChrome address bar |  |
 | URL plug text |Q%E2%88%B6-are-images-VC-ed-in-the-GitLab-and-GitHub-wikis-%E2%81%87 |
+
+THis page
+
+| What | It looks like |
+|---|---|
+| Link | |
+| Page title | |
+|  Page title edit box | KLUGE∶  unicode look alike  special characters in wiki page topic names |
+|  gChrome address bar | KLUGE∶--unicode-look-alike--special-characters-in-wiki-page-topic-names |
+| URL plug text |  |
