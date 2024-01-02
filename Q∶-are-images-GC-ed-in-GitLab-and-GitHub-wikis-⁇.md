@@ -16,7 +16,7 @@ Or are they using the old bogus model, where images do not need to be VC-ed? I h
 
 Related:
 
-[[Q: Is there a concept of version history for an image, in the GitLab and GitHub wikis?]]  
+[[Q∶ Is there a concept of version history for an image, in the GitLab and GitHub wikis ⁇]]  
 <br/>A: yes, they are VC'ed 
 2024-01-01:  changed page name
 ** i.e. with ASCII colon --> unicode RATIO
