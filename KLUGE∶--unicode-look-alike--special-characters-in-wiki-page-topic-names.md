@@ -19,4 +19,5 @@ THis page
 | Page title | |
 |  Page title edit box | KLUGE∶  unicode look alike  special characters in wiki page topic names |
 |  gChrome address bar | KLUGE∶--unicode-look-alike--special-characters-in-wiki-page-topic-names |
-| URL plug text |  |
+| URL plug text | KLUGE%E2%88%B6--unicode-look-alike--special-characters-in-wiki-page-topic-names |
+| GH pasted | [KLUGE∶ unicode look-alike special characters in wiki page-topic names](https://github.com/AndyGlew/Ag-stuff/wiki/KLUGE%E2%88%B6--unicode-look-alike--special-characters-in-wiki-page-topic-names) |
