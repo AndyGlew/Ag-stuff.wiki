@@ -11,14 +11,13 @@
 | [[gChrome address bar]] |  |
 | [[URL plug text]] |Q%E2%88%B6-are-images-VC-ed-in-the-GitLab-and-GitHub-wikis-%E2%81%87 |
 
-THis page
+This page
 
 | | What | It looks like |
 |---|---|---|
-| RT-FAIL | Link 
-| [[KLUGE∶ unicode look alike special characters in wiki page topic names]] <br/> F**k GH Markdown  converts -dashes to spaces :-( <br/> I will "fix" that elsewhere. But it sucks.
+| RT-FAIL | Link | F**k GH Markdown  converts -dashes to spaces :-( <br/> I will "fix" that elsewhere. But it sucks. | | | [[KLUGE∶ unicode look alike special characters in wiki page topic names]] <br/> 
 | | | [[KLUGE∶  unicode look-alike  special characters in wiki page topic names]]
-|-
+|---|---|---|
 | OK | Page title | KLUGE∶  unicode look alike  special characters in wiki page topic names |
 | OK | Page title edit box | KLUGE∶  unicode look alike  special characters in wiki page topic names |
 | OK | [[gChrome address bar]] | KLUGE∶--unicode-look-alike--special-characters-in-wiki-page-topic-names |
