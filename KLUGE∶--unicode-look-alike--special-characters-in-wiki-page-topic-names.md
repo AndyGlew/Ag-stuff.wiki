@@ -8,16 +8,17 @@
 |---|---|
 | Link | [[Q∶ are images VC-ed in the GitLab and GitHub wikis ⁇]] |
 | Link Text | |
-| gChrome address bar |  |
-| URL plug text |Q%E2%88%B6-are-images-VC-ed-in-the-GitLab-and-GitHub-wikis-%E2%81%87 |
+| [[gChrome address bar]] |  |
+| [[URL plug text]] |Q%E2%88%B6-are-images-VC-ed-in-the-GitLab-and-GitHub-wikis-%E2%81%87 |
 
 THis page
 
-| What | It looks like |
-|---|---|
-| Link | |
-| Page title | |
-|  Page title edit box | KLUGE∶  unicode look alike  special characters in wiki page topic names |
-|  gChrome address bar | KLUGE∶--unicode-look-alike--special-characters-in-wiki-page-topic-names |
-| URL plug text | KLUGE%E2%88%B6--unicode-look-alike--special-characters-in-wiki-page-topic-names |
-| GH pasted | [KLUGE∶ unicode look-alike special characters in wiki page-topic names](https://github.com/AndyGlew/Ag-stuff/wiki/KLUGE%E2%88%B6--unicode-look-alike--special-characters-in-wiki-page-topic-names) |
+| | What | It looks like |
+|---|---|---|
+| OK | Link | [[KLUGE∶ unicode look alike special characters in wiki page topic names]]  |
+| OK | Page title | KLUGE∶  unicode look alike  special characters in wiki page topic names |
+| OK | Page title edit box | KLUGE∶  unicode look alike  special characters in wiki page topic names |
+| OK | [[gChrome address bar]] | KLUGE∶--unicode-look-alike--special-characters-in-wiki-page-topic-names |
+| % | [[URL plug text]] | KLUGE%E2%88%B6--unicode-look-alike--special-characters-in-wiki-page-topic-names |
+| % | ... Pasted into emacs | KLUGE%E2%88%B6--unicode-look-alike--special-characters-in-wiki-page-topic-names |
+| []() % |  link pasted into GitHub | [](), i.e. [KLUGE∶ unicode look-alike special characters in wiki page-topic names](https://github.com/AndyGlew/Ag-stuff/wiki/KLUGE%E2%88%B6--unicode-look-alike--special-characters-in-wiki-page-topic-names) |
