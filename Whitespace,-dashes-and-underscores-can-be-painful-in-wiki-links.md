@@ -1,17 +1,17 @@
 This page, [[Whitespace, dashes and underscores can be painful in wiki links]]
 is a special case of the general issue [[Special characters can be painful in wiki links]].
 
-But one doesn't normally think of  the blank space character,  -hyphen, or _underscore  as being "special characters" -  yet  their handling is often  painful,  even when working in a single wiki, but especially when moving wiki text between different wiki implementations.
+One doesn't normally think of  the blank space character,  -hyphen, or _underscore  as being "special characters" -  yet  their handling is often  painful,  even when working in a single wiki, but especially when moving wiki text between different wiki implementations.
 
 The problems  start with the handling of  white space,  and how it interacts with the handling of -hyphens and  _underscores.
 
-== Implicit wiki links are the biggest problem but not the only problem
+## Implicit wiki links are the biggest problem but not the only problem
 
 Many of the problems described here relate to  implicit wiki links, like `[[descriptive text]]`  in Markdown or MediaWiki, where the  page slug of the URL is computed as a function of the descriptive text.
 
 There are fewer problems when there are explicit wiki links, but nevertheless  some arise.
 
-== Background
+## Background
 
 For whitespace, let us limit  ourselves to  the ASCII space character, {U+0020}.
 * I am willing to  concede that putting  the ASCII tab  character  in a page title is sufficiently special.  
@@ -34,8 +34,7 @@ For a slightly wider programming community, you have to handle things like lisp-
 But if you are going to use a wiki for discussions  beyond programming, you have to handle  spaces and -hyphens
 *  not to mention the other ordinary ASCII special characters that are often maltreated by wiki software, like ?!:#@&<> -- but that is for the general issue [[Special characters can be painful in wiki links]].
 
-
-==  White space handling is sometimes the root of this evil
+##  White space handling is sometimes the root of this evil
 
 The problem is that blank spaces  are often not allowed to be represented in raw URLs. (Nor are  many other ASCII  special characters.) See [RFC 3986](https://datatracker.ietf.org/doc/html/rfc3986) for an incomplete list of reserved and unreserved characters allowed or not allowed in URIs.
 
@@ -67,7 +66,7 @@ Unfortunately many wikis,  like the GitLab and GitHub wikis, perform ambiguous, 
 
 These transformations are lossy, if  hyphens or underscores are not themselves reversibly encoded.
 
-= Ranting on and on about  problems I have seen with the wiki mappings
+## Ranting on and on about  problems I have seen with the wiki mappings
 
 NOTE:  this rent is generic to 
 [[Special characters can be painful in wiki links]]
@@ -132,7 +131,7 @@ While you may start by computing the page slug and the wiki page title from the 
 * often  you may copy/paste,  and manually or automatically create a new implicit link from the page slug or wiki page title
 * or the filenames may be used  by tools to create  implicit or explicit wiki links
 
-== Why did I write this?
+## Why did I write this?
 
 Why did I write this?
 
@@ -146,7 +145,7 @@ I guess I'm just ranting and  moaning.
 
 And partially explaining why I'm considering using [[unicode lookalike special characters in wikis]]
 
-== Design goals for special characters in wikis
+## Design goals for special characters in wikis
 
 *  it should be possible to display all characters in the wiki content without too much hassle
 
@@ -177,9 +176,9 @@ I would like to minimize the number of times you need to change the name of the 
 
 
 
-== TBD
+## TBD
 
-Much of the above  good be refactored into a generic page [[Special characters can be painful in wiki links]].
+Much of the above should be refactored into a generic page [[Special characters can be painful in wiki links]].
 
 
 
